@@ -1,0 +1,26 @@
+# --- secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*storage-state*.json
+*storageState*.json
+.auth/
+vast_api_key*
+# --- large / hidden inputs ---
+hidden_eval/
+*.zip
+weights/
+*.pt
+*.safetensors
+adapter/
+datasets/
+# --- build ---
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
