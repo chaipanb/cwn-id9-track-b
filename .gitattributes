@@ -1,0 +1,12 @@
+# ห้าม git แปลง line ending ของไฟล์หลักฐาน (sha256 ต้องตรงกับ heartbeat)
+hw/results/** -text
+evidence/** -text
+*.jsonl -text
+*.csv -text
+*.log -text
+*.gz binary
+*.mp4 binary
+*.gif binary
+*.jpg binary
+*.png binary
+*.pt binary
