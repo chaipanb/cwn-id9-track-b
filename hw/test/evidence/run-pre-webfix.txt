@@ -1,0 +1,206 @@
+
+Running 67 tests using 1 worker
+
+
+  ✓   1 e2e/tc.spec.js:188:4 › TC-R1-1 p39.png ต้อง WARN (5.8s)
+
+  ✓   2 e2e/tc.spec.js:188:4 › TC-R1-2 p40.png ต้อง WARN (5.2s)
+
+  ✓   3 e2e/tc.spec.js:188:4 › TC-R1-3 p41.png ต้อง WARN (5.2s)
+
+  ✓   4 e2e/tc.spec.js:188:4 › TC-R1-4 p69.png ต้อง WARN (5.2s)
+
+  ✓   5 e2e/tc.spec.js:188:4 › TC-R1-5 p70.png ต้อง ALERT (5.2s)
+
+  ✓   6 e2e/tc.spec.js:188:4 › TC-R1-6 p71.png ต้อง ALERT (5.2s)
+
+  ✓   7 e2e/tc.spec.js:188:4 › TC-R2-1 p34.png ต้อง OK (5.2s)
+
+  ✓   8 e2e/tc.spec.js:188:4 › TC-R2-2 p35.png ต้อง WARN (5.2s)
+
+  ✓   9 e2e/tc.spec.js:188:4 › TC-R2-3 p36.png ต้อง WARN (5.2s)
+
+  ✓  10 e2e/tc.spec.js:188:4 › TC-R3-1 p10_w59.png ต้อง OK (5.3s)
+
+  ✓  11 e2e/tc.spec.js:188:4 › TC-R3-2 p10_w60.png ต้อง OK (5.2s)
+
+  ✓  12 e2e/tc.spec.js:188:4 › TC-R3-3 p10_w61.png ต้อง INVALID (5.3s)
+
+  ✓  13 e2e/tc.spec.js:188:4 › TC-R4-1 p10_s99.png ต้อง INVALID (5.2s)
+
+  ✓  14 e2e/tc.spec.js:188:4 › TC-R4-2 p10_s100.png ต้อง OK (5.2s)
+
+  ✓  15 e2e/tc.spec.js:188:4 › TC-R4-3 p10_s101.png ต้อง OK (5.1s)
+
+  ✓  16 e2e/tc.spec.js:188:4 › TC-PRI-1 p90_w61.png ต้อง INVALID (5.1s)
+
+  ✓  17 e2e/tc.spec.js:188:4 › TC-PRI-2 p90_s99.png ต้อง INVALID (5.2s)
+
+  ✓  18 e2e/tc.spec.js:188:4 › TC-PRI-3 p90.png ต้อง ALERT (5.2s)
+
+  ✓  19 e2e/tc.spec.js:192:1 › TC-R2-4 p64/p65/p66 ต้อง WARN (5.3s)
+
+  ✓  20 e2e/tc.spec.js:196:1 › TC-SUM-1 สรุปสถานะและ top 3 ของชุด (2.6s)
+
+  ✓  21 e2e/tc.spec.js:209:1 › TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq (2.7s)
+
+  ✓  22 e2e/tc.spec.js:219:1 › TC-SUM-3 ชุด 2 รายการแสดง top 2 (2.6s)
+
+  ✓  23 e2e/tc.spec.js:226:1 › TC-MOCK-1 ชื่อ house.png ใช้ค่าเริ่ม p10 (5.4s)
+
+  ✓  24 e2e/tc.spec.js:230:1 › TC-MOCK-2 p49/p50 ต้อง WARN (5.1s)
+
+  ✓  25 e2e/tc.spec.js:234:1 › TC-MOCK-3 p0 ต้อง OK และ p100 ต้อง ALERT (5.2s)
+
+  ✓  26 e2e/tc.spec.js:241:35 › TC-G1-0 จำนวนไฟล์ 0 (1.7s)
+
+  ✓  27 e2e/tc.spec.js:241:35 › TC-G1-1 จำนวนไฟล์ 1 (1.8s)
+
+  ✓  28 e2e/tc.spec.js:241:35 › TC-G1-2 จำนวนไฟล์ 2 (1.7s)
+
+  ✓  29 e2e/tc.spec.js:241:35 › TC-G1-29 จำนวนไฟล์ 29 (1.9s)
+
+  ✓  30 e2e/tc.spec.js:241:35 › TC-G1-30 จำนวนไฟล์ 30 (2.3s)
+
+  ✓  31 e2e/tc.spec.js:241:35 › TC-G1-31 จำนวนไฟล์ 31 (1.8s)
+
+  ✓  32 e2e/tc.spec.js:254:1 › TC-G2-1 รับ 5MB พอดีและปฏิเสธ 1 byte เกินแบบ atomic (4.0s)
+
+  ✓  33 e2e/tc.spec.js:263:1 › TC-G2-2 magic bytes ปฏิเสธ fake PNG และชนิด GIF/PDF (2.8s)
+
+  ✓  34 e2e/tc.spec.js:270:1 › TC-G2-3 รับ JPG และ PNG ในชุดเดียว (5.3s)
+
+  ✓  35 e2e/tc.spec.js:275:1 › TC-G3-1 ชุดด่วนรับ 5 และปฏิเสธ 6 ทั้งชุด (2.7s)
+
+  ✓  36 e2e/tc.spec.js:282:1 › TC-G3-2 ชุดด่วน 4 รายการรับและ data-urgent=true (2.1s)
+
+  ✓  37 e2e/tc.spec.js:287:1 › TC-G4-1 dispatcher จัดลำดับ 4:1 ตาม seq 1–20 (5.1s)
+
+  ✓  38 e2e/tc.spec.js:299:1 › TC-G4-2 ไม่มีงานปกติรอ urgent ติดกัน 6 รายการ (3.2s)
+
+  ✓  39 e2e/tc.spec.js:307:1 › TC-G4-3 selector streak 3/4 (890ms)
+
+  ✓  40 e2e/tc.spec.js:310:1 › TC-G5-1 จำกัด retry ไม่เกิน 3 ครั้ง (5.7s)
+
+  ✓  41 e2e/tc.spec.js:320:1 › TC-G5-2 timeout 59/60/61 วินาที (908ms)
+
+  ✓  42 e2e/tc.spec.js:327:1 › TC-G5-3 bad JSON/label → answer null และ ERROR หลัง 3 ครั้ง (757ms)
+
+  ✓  43 e2e/tc.spec.js:336:1 › TC-G6-1 เพดานคิวและ Retry-After 199/200/201 (6.7s)
+
+  ✓  44 e2e/tc.spec.js:348:1 › TC-G6-2 Retry-After 207/208/209 = 60/60/120 (5.8s)
+
+  ✘  45 e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim (9.7s)
+
+  ✓  46 e2e/tc.spec.js:375:1 › TC-G8-2 staff/admin แก้ผลไม่ได้ (5.7s)
+
+  ✓  47 e2e/tc.spec.js:392:1 › TC-G9-1 ตัวหารอัตรา OK และ total (9.7s)
+
+  ✓  48 e2e/tc.spec.js:401:1 › TC-G9-2 rounding half-up ที่ 49.94/49.95/49.96 (759ms)
+
+  ✓  49 e2e/tc.spec.js:408:1 › TC-G9-3 Bangkok day boundary และ report-date (2.0s)
+
+  ✓  50 e2e/tc.spec.js:423:1 › TC-G10-1 167/335 = 49.9 เป็น red และไม่แบ่งหน้า (48.4s)
+
+  ✓  51 e2e/tc.spec.js:429:1 › TC-G10-2 1/2 = 50.0 ไม่เป็น red (3.0s)
+
+  ✓  52 e2e/tc.spec.js:434:1 › TC-G10-3 168/335 = 50.1 ไม่เป็น red (47.5s)
+
+  ✓  53 e2e/tc.spec.js:439:1 › TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red (3.5s)
+
+  ✓  54 e2e/tc.spec.js:450:1 › TC-G11-1 CSV header และค่าทุกช่องตรงกับ U1/U2 (4.6s)
+
+  ✓  55 e2e/tc.spec.js:460:1 › TC-G12-1 login ครบ 4 บัญชีและรหัสผิด (3.0s)
+
+  ✓  56 e2e/tc.spec.js:468:1 › TC-G12-2 staff2 ไม่เห็น U1 และ reviewer เห็นทุกหน่วย (4.2s)
+
+  ✓  57 e2e/tc.spec.js:481:1 › TC-G12-3 admin ดู /telemetry อย่างเดียว (1.9s)
+
+  ✓  58 e2e/tc.spec.js:486:1 › TC-G12-4 staff1/reviewer1 ถูกกันหน้านอกสิทธิ์ (2.1s)
+
+  ✓  59 e2e/tc.spec.js:490:1 › TC-FR4-1 S/W/P จากพิกเซล RGB จริง (2.2s)
+
+  ✓  60 e2e/tc.spec.js:496:1 › TC-FR6-1 คำขอโมเดลและ X-Request-Id/X-Upstream (2.3s)
+
+  ✘  61 e2e/tc.spec.js:512:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน (8.1s)
+
+  ✓  62 e2e/tc.spec.js:520:1 › TC-FR15-1 telemetry-pending และ upstream-row (3.9s)
+
+  ✓  63 e2e/tc.spec.js:530:1 › TC-FR16-1 build-stamp ทุกหน้า (3.1s)
+
+  ✓  64 e2e/tc.spec.js:543:1 › TC-FR18-1 BUG_MODE=0 conform และ BUG_MODE=1 มี 3 fault (1.3s)
+
+  ✓  65 e2e/tc.spec.js:546:1 › TC-LB-1 30 รายการเสร็จใน 60 วินาทีผ่าน 2 upstream (6.1s)
+
+  ✓  66 e2e/tc.spec.js:558:1 › TC-FO-1 failover mock ส่ง 20 รายการและตรวจ upstream down (30.5s)
+
+  ✓  67 e2e/tc.spec.js:577:1 › TC-FR19-1 artifacts pipeline AI และ quality/SLO (658ms)
+
+
+  1) e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ───────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('result-row').first()
+    Expected substring: [32m"reviewer1"[39m
+    Received string:    [31m"p45.pngU1—OK (แก้ผล)WARN45สรุปจำลอง p4511172.19.0.2:8001578ee526a2aa77527f7f22/12/2569 08:54:59แก้ผล"[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('result-row').first()[22m
+    [2m    9 × locator resolved to <tr data-seq="1" data-unit="U1" data-p-pct="45" data-status="OK" data-attempts="1" data-item="p45.png" data-urgent="false" data-label="undamaged" data-overridden="true" data-testid="result-row" data-original-status="WARN" data-upstream="172.19.0.2:8001" data-id="af445422-1f60-416c-9118-36e1c856dd0b" data-request-id="578ee526a2aa9bb9d6609073d886da62" data-batch-id="77527f7f-ccbb-44d8-b868-c2e59f0de98b">…</tr>[22m
+    [2m      - unexpected value "p45.pngU1—OK (แก้ผล)WARN45สรุปจำลอง p4511172.19.0.2:8001578ee526a2aa77527f7f22/12/2569 08:54:59แก้ผล"[22m
+
+
+      370 |     await expect(row).toHaveAttribute('data-status',status); await expect(row).toHaveAttribute('data-original-status','WARN');
+      371 |   }
+    > 372 |   await expect(row).toContainText('reviewer1'); await expect(row).toContainText('ตรวจภาพซ้ำแล้ว');
+          |                     ^
+      373 |   await expect(row).toContainText(/20\d\d[-/]/);
+      374 | });
+      375 | test('TC-G8-2 staff/admin แก้ผลไม่ได้', async ({ page }) => {
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:372:21
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-final-out/tc-TC-G8-1-เหตุผล-override-9-10-11-code-point-หลัง-trim/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-final-out/tc-TC-G8-1-เหตุผล-override-9-10-11-code-point-หลัง-trim/error-context.md
+
+  2) e2e/tc.spec.js:512:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน ─────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('result-row').first()
+    Expected substring: [32m"damaged"[39m
+    Received string:    [31m"p70.pngU1—ALERTALERT70สรุปจำลอง p7021172.19.0.6:80021d1ce958f0338f9552b722/12/2569 08:57:33"[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('result-row').first()[22m
+    [2m    9 × locator resolved to <tr data-seq="2" data-unit="U1" data-p-pct="70" data-attempts="1" data-item="p70.png" data-urgent="false" data-status="ALERT" data-label="damaged" data-overridden="false" data-testid="result-row" data-original-status="ALERT" data-upstream="172.19.0.6:8002" data-id="6cb2c850-c704-4fd3-ba33-0f2022849234" data-request-id="1d1ce958f033de029cee8e2136742fc6" data-batch-id="8f9552b7-0025-41e4-9954-abce33cfd873">…</tr>[22m
+    [2m      - unexpected value "p70.pngU1—ALERTALERT70สรุปจำลอง p7021172.19.0.6:80021d1ce958f0338f9552b722/12/2569 08:57:33"[22m
+
+
+      515 |   const newest=rows.first(); await expect(newest).toHaveAttribute('data-item','p70.png');
+      516 |   for(const key of ['data-item','data-unit','data-urgent','data-status','data-original-status','data-seq','data-attempts','data-upstream','data-request-id']) await expect(newest).toHaveAttribute(key,/.*\S.*/);
+    > 517 |   await expect(newest).toContainText('damaged'); await expect(newest).toContainText('70'); await expect(newest).toContainText('สรุปจำลอง p70');
+          |                        ^
+      518 |   await expect(rows.nth(1)).toHaveAttribute('data-item','p10.png');
+      519 | });
+      520 | test('TC-FR15-1 telemetry-pending และ upstream-row', async ({ page }) => {
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:517:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-final-out/tc-TC-FR10-1-attribute-ครบและรายการใหม่อยู่บน/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-final-out/tc-TC-FR10-1-attribute-ครบและรายการใหม่อยู่บน/error-context.md
+
+  2 failed
+    e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ────────────────────
+    e2e/tc.spec.js:512:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน ──────────────────────────────
+  65 passed (6.6m)
+exit=1

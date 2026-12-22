@@ -1,0 +1,168 @@
+{
+ "run_id": "d4-b-1",
+ "mode": "run",
+ "goal": "D1 exploration + D4 full automation StormEye (Track B, problem 6)",
+ "created": "2026-12-21T20:44:59+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "EXPB": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "EXPB",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9b-stormeye/app",
+    "timeout": 3000,
+    "account": "cyolo",
+    "prompt": "Project StormEye (Track B, problem 6). App root /workspace/plans/hw9b-stormeye/app; the web runs in MOCK mode at http://127.0.0.1:3431 (docker compose stack already up; test reset endpoint POST /api/test/reset with header X-Test-Key: hw-test-key; users staff1/staff2/reviewer1/admin1 password Hw-test-pass — check docs/TEST-DATA.md). Spec: /workspace/hw9b/spec/README.md and /workspace/hw9b/spec/06_stormeye.md. Docs: /workspace/hw9b/docs/ (USER-STORIES, REQUIREMENTS, DESIGN, TEST-DATA). ABSOLUTELY DO NOT open or read /workspace/hw9b/docs/BUGS-SECRET.md or any file named BUGS-SECRET. DO NOT modify any web/app source code (web/, nginx/, mock-ai/, docker-compose.yml) and do not restart containers; if the web looks wrong, record it as a finding. Never print or write secrets. Write in Thai for docs. TASK D1 exploration: read test/CHARTERS.md (>=4 charters). Explore the live web for EVERY charter using the `playwright-cli` command (installed globally; run `playwright-cli --help`; use a named session e.g. -s=exp, `open http://127.0.0.1:3431/login`, fill/click/snapshot/screenshot, close at end). Save each charter's playwright-cli command transcript and 1-3 screenshots under test/evidence/exploration/CH-<n>/ (commands.txt + png). Then write test/EXPLORATION.md: header 'ผู้สำรวจ: Codex (OpenAI) — CLI codex + playwright-cli — บัญชี cyolo1'; for each charter in order: charter id/title, timebox used, 'ผลที่คาด' (copied from CHARTERS.md, written BEFORE) then 'ผลที่พบ' (what you actually observed, with evidence file paths), deviations/questions, follow-up TC ids. Also update CHARTERS.md 'ผลที่พบ' field from 'รอสำรวจ' to a one-line pointer to EXPLORATION.md section. Every charter MUST have findings. Report a summary.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T20:45:14+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "สำรวจครบทั้ง 4 charter ด้วย `playwright-cli` บน `http://127.0.0.1:3431` แล้ว บันทึกผลที่พบ ข้อที่ยังต้องตรวจ และ follow-up TC ใน [EXPLORATION.md](/workspace/plans/hw9b-stormeye/app/test/EXPLORATION.md) และชี้ลิงก์ไว้ใน [CHARTERS.md](/workspace/plans/hw9b-stormeye/app/test/CHARTERS.md)\n\nหลักฐานมี `commands.txt` ทุก charter และภาพ PNG รวม 8 ภาพ ใน `test/evidence/exploration/CH-1` ถึง `CH-4` ผลสำคัญที่พบ:\n\n- ส่งโดยไม่เลือกภาพถูกปฏิเสธพร้อมข้อความชัดเจน; ส่งภาพด่วนหนึ่งภาพได้ผล OK\n- ภาพ p_pct=90 ที่เมฆบัง 61% ได้สถานะ INVALID และแสดงสถานะนี้ในสรุป batch\n- Results และ telemetry แสดง metadata รวมถึง seq, attempts, upstream และ request id\n- เหตุผล override 9 ตัวอักษรถูกปฏิเสธ; เมื่อผ่าน ระบบแสดงสถานะใหม่คู่กับสถานะเดิม\n- staff1 เปิด `/report` แล้วถูกปฏิเสธด้วย 403\n\nข้อที่ยังไม่พิสูจน์ เช่น ค่าขอบจำนวนไฟล์/ขนาด, คิว 4:1, retry, CSV และอัตรารายวัน ระบุไว้พร้อม follow-up TC แล้ว ไม่ได้รัน test suite และไม่ได้แก้ source code เว็บ ติดตั้ง Google Chrome เพิ่มเพื่อให้ `playwright-cli` เปิด browser ได้\n\n\n\nไฟล์ progress: [EXPB__progress.md](/workspace/.agent-team/d4-b-1/msgs/EXPB__progress.md)",
+   "error": "",
+   "out": "/workspace/.agent-team/d4-b-1/out/EXPB.md",
+   "ended": "2026-12-21T20:58:56+07:00",
+   "duration_s": 822.2,
+   "review": null
+  },
+  "AUTOB": {
+   "status": "failed",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 4,
+   "spec_node": {
+    "id": "AUTOB",
+    "depends_on": [
+     "EXPB"
+    ],
+    "difficulty": 4,
+    "cwd": "/workspace/plans/hw9b-stormeye/app",
+    "timeout": 3600,
+    "account": "cyolo",
+    "prompt": "Project StormEye (Track B, problem 6). App root /workspace/plans/hw9b-stormeye/app; the web runs in MOCK mode at http://127.0.0.1:3431 (docker compose stack already up; test reset endpoint POST /api/test/reset with header X-Test-Key: hw-test-key; users staff1/staff2/reviewer1/admin1 password Hw-test-pass — check docs/TEST-DATA.md). Spec: /workspace/hw9b/spec/README.md and /workspace/hw9b/spec/06_stormeye.md. Docs: /workspace/hw9b/docs/ (USER-STORIES, REQUIREMENTS, DESIGN, TEST-DATA). ABSOLUTELY DO NOT open or read /workspace/hw9b/docs/BUGS-SECRET.md or any file named BUGS-SECRET. DO NOT modify any web/app source code (web/, nginx/, mock-ai/, docker-compose.yml) and do not restart containers; if the web looks wrong, record it as a finding. Never print or write secrets. Write in Thai for docs. TASK D4 automation: test/TEST-PLAN.md (already cross-reviewed; see test/PLAN-REVIEW.md 'ช่องว่าง automation' and open items) lists every TC. Goal: EVERY TC id in TEST-PLAN.md gets exactly ONE Playwright test in test/e2e/tc.spec.js whose title STARTS with that TC id followed by a space (split multi-id tests like 'TC-X-1 to TC-X-3' into one test per id; keep existing passing tests' logic). Each test must record video and afterEach must convert it to test/e2e/evidence/gif/<TC-id>.gif (960px wide, 10fps, <=20s, <=3MB; ffmpeg available) — keep/adapt the existing afterEach. Assertions must follow the TC 'Expected' exactly (data-testid, data-* attributes, HTTP codes). Fix weak assertions listed in PLAN-REVIEW (e.g. role checks must assert the forbidden page is NOT shown). Respect business rules in tests themselves (e.g. batch size limits; staff has no report permission -> use the right role). For TCs that are not UI (artifact/model/SLO/unit-level/failover), still write a Playwright test that genuinely performs the check (e.g. request API, run a script via child_process, read result files under ~/hw or repo if present) and render the evidence it checked into the page with page.setContent so the GIF shows it; if the needed artifact does not exist in mock mode, the test should fail honestly (do not fake). Do not use test.skip. Then run the full suite serially: `cd /workspace/plans/hw9b-stormeye/app && BASE_URL=http://127.0.0.1:3431 NODE_PATH=<the node_modules that has @playwright/test> <playwright bin> test test/e2e/tc.spec.js --workers=1 --reporter=list,json` saving JSON to test/evidence/run-normal.json and the list output to test/evidence/run-normal.txt. Iterate to fix SCRIPT errors only. For each remaining failure decide category เว็บผิด / แผนผิด / สคริปต์ผิด with evidence; if แผนผิด, fix TEST-PLAN.md and note it. Write test/evidence/TRIAGE-DRAFT.md listing every failing TC with category, error message and reasoning. Report: total TCs in plan, tests in spec, passed/failed, GIF count, any TC id without GIF.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "EXPB"
+   ],
+   "planned": "cyolo1",
+   "started": "2026-12-22T06:28:17+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "xhigh",
+   "error": "You’ve hit your usage limit. Upgrade to Plus to continue using Codex (https://chatgpt.com/explore/plus), or try again at Jan 20th, 2027 9:02 AM.",
+   "value": "",
+   "out": "/workspace/.agent-team/d4-b-1/out/AUTOB.md",
+   "ended": "2026-12-22T06:52:11+07:00",
+   "duration_s": 1433.7,
+   "review": null
+  }
+ },
+ "accounts": {
+  "cyolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 10.7s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": "2026-12-21T09:02:31+07:00",
+    "primary": {
+     "used_percent": 0.0,
+     "window_minutes": 43200,
+     "resets": "2027-01-20 09:02"
+    },
+    "week_pct": 0,
+    "plan": "free"
+   },
+   "unusable": "ล้ม: You’ve hit your usage limit. Upgrade to Plus to continue us…",
+   "stop_reason": null
+  },
+  "cyolo2": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo3": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo4": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo5": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  }
+ },
+ "running": [],
+ "switches": [
+  {
+   "node": "AUTOB",
+   "from": "cyolo1",
+   "to": null,
+   "reason": "cyolo1 ล้มเพราะ limit",
+   "ts": "2026-12-22T06:52:11+07:00"
+  }
+ ],
+ "lead_history": [],
+ "events": [
+  {
+   "node": "AUTOB",
+   "to": null,
+   "reason": "cyolo1 ล้มเพราะ limit",
+   "from": "cyolo1",
+   "ts": "2026-12-22T06:52:11+07:00",
+   "event": "worker_switch"
+  }
+ ],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "cyolo1",
+  "cyolo2",
+  "cyolo3",
+  "cyolo4",
+  "cyolo5"
+ ]
+}

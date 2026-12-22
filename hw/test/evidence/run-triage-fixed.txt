@@ -1,0 +1,165 @@
+
+Running 15 tests using 1 worker
+
+
+  ✘   1 e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim (10.7s)
+
+  ✓   2 e2e/tc.spec.js:392:1 › TC-G9-1 ตัวหารอัตรา OK และ total (10.0s)
+
+  ✓   3 e2e/tc.spec.js:423:1 › TC-G10-1 167/335 = 49.9 เป็น red และไม่แบ่งหน้า (50.6s)
+
+  ✓   4 e2e/tc.spec.js:429:1 › TC-G10-2 1/2 = 50.0 ไม่เป็น red (3.2s)
+
+  ✓   5 e2e/tc.spec.js:434:1 › TC-G10-3 168/335 = 50.1 ไม่เป็น red (47.5s)
+
+  ✘   6 e2e/tc.spec.js:439:1 › TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red (9.5s)
+
+  ✓   7 e2e/tc.spec.js:446:1 › TC-G11-1 CSV header และค่าทุกช่องตรงกับ U1/U2 (4.5s)
+
+  ✓   8 e2e/tc.spec.js:464:1 › TC-G12-2 staff2 ไม่เห็น U1 และ reviewer เห็นทุกหน่วย (5.0s)
+
+  ✓   9 e2e/tc.spec.js:492:1 › TC-FR6-1 คำขอโมเดลและ X-Request-Id/X-Upstream (2.4s)
+
+  ✘  10 e2e/tc.spec.js:508:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน (8.2s)
+
+  ✘  11 e2e/tc.spec.js:516:1 › TC-FR15-1 telemetry-pending และ upstream-row (8.6s)
+
+  ✓  12 e2e/tc.spec.js:525:1 › TC-FR16-1 build-stamp ทุกหน้า (3.3s)
+
+  ✓  13 e2e/tc.spec.js:541:1 › TC-LB-1 30 รายการเสร็จใน 60 วินาทีผ่าน 2 upstream (6.3s)
+
+  ✓  14 e2e/tc.spec.js:553:1 › TC-FO-1 failover mock ส่ง 20 รายการและตรวจ upstream down (30.5s)
+
+  ✓  15 e2e/tc.spec.js:572:1 › TC-FR19-1 artifacts pipeline AI และ quality/SLO (656ms)
+
+
+  1) e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ───────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('result-row').first()
+    Expected substring: [32m"reviewer1"[39m
+    Received string:    [31m"p45.pngU1—OK (แก้ผล)WARN45สรุปจำลอง p4511172.19.0.6:800288569d0c02b8c733da9c22/12/2569 08:39:46แก้ผล"[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('result-row').first()[22m
+    [2m    9 × locator resolved to <tr data-seq="1" data-unit="U1" data-p-pct="45" data-status="OK" data-attempts="1" data-item="p45.png" data-urgent="false" data-label="undamaged" data-overridden="true" data-testid="result-row" data-original-status="WARN" data-upstream="172.19.0.6:8002" data-id="eedb8bde-1995-476a-8e9f-8de7d3e43624" data-request-id="88569d0c02b8dbec69ec69e92bdccb5f" data-batch-id="c733da9c-1fcf-4b1a-947e-558eecc178da">…</tr>[22m
+    [2m      - unexpected value "p45.pngU1—OK (แก้ผล)WARN45สรุปจำลอง p4511172.19.0.6:800288569d0c02b8c733da9c22/12/2569 08:39:46แก้ผล"[22m
+
+
+      370 |     await expect(row).toHaveAttribute('data-status',status); await expect(row).toHaveAttribute('data-original-status','WARN');
+      371 |   }
+    > 372 |   await expect(row).toContainText('reviewer1'); await expect(row).toContainText('ตรวจภาพซ้ำแล้ว');
+          |                     ^
+      373 |   await expect(row).toContainText(/20\d\d[-/]/);
+      374 | });
+      375 | test('TC-G8-2 staff/admin แก้ผลไม่ได้', async ({ page }) => {
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:372:21
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-fix-out/tc-TC-G8-1-เหตุผล-override-9-10-11-code-point-หลัง-trim/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-fix-out/tc-TC-G8-1-เหตุผล-override-9-10-11-code-point-หลัง-trim/error-context.md
+
+  2) e2e/tc.spec.js:439:1 › TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red ─────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveAttribute[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator:  locator('[data-testid="report-row"][data-unit="U1"]')
+    Expected: [32m"0.0"[39m
+    Received: [31m"[7m5[27m0.0"[39m
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toHaveAttribute" with timeout 5000ms[22m
+    [2m  - waiting for locator('[data-testid="report-row"][data-unit="U1"]')[22m
+    [2m    9 × locator resolved to <tr data-n-ok="1" data-unit="U1" data-total="2" data-n-warn="1" data-n-alert="0" data-n-error="0" data-alert="none" data-n-invalid="0" data-n-pending="0" data-ok-rate="50.0" data-date="2026-12-22" data-testid="report-row">…</tr>[22m
+    [2m      - unexpected value "50.0"[22m
+
+
+      442 |   await page.getByTestId('override-status').selectOption('WARN'); await page.getByTestId('override-reason').fill('เปลี่ยนตามหลักฐาน'); await page.getByTestId('override-submit').click();
+      443 |   await page.goto('/report'); const row=reportRow(page,'U1');
+    > 444 |   await expect(row).toHaveAttribute('data-ok-rate','0.0'); await expect(row).toHaveAttribute('data-alert','red'); await expect(row).toHaveAttribute('data-total','2');
+          |                     ^
+      445 | });
+      446 | test('TC-G11-1 CSV header และค่าทุกช่องตรงกับ U1/U2', async ({ page }) => {
+      447 |   await reset(page); await login(page); await upload(page,['p10.png']); await waitDoneCount(page,1);
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:444:21
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-fix-out/tc-TC-G10-4-override-เปลี่ยนอัตราเป็น-0-0-red/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-fix-out/tc-TC-G10-4-override-เปลี่ยนอัตราเป็น-0-0-red/error-context.md
+
+  3) e2e/tc.spec.js:508:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน ─────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('result-row').first()
+    Expected substring: [32m"damaged"[39m
+    Received string:    [31m"p70.pngU1—ALERTALERT70สรุปจำลอง p7021172.19.0.6:8002727fc33f35f3d98903a722/12/2569 08:42:15"[39m
+    Timeout: 5000ms
+
+    Call log:
+    [2m  - Expect "toContainText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('result-row').first()[22m
+    [2m    9 × locator resolved to <tr data-seq="2" data-unit="U1" data-p-pct="70" data-attempts="1" data-item="p70.png" data-urgent="false" data-status="ALERT" data-label="damaged" data-overridden="false" data-testid="result-row" data-original-status="ALERT" data-upstream="172.19.0.6:8002" data-id="09ff48f1-0bc4-4ffe-8124-0aad6589df1c" data-request-id="727fc33f35f300b7b15b8599c5da9719" data-batch-id="d98903a7-9582-4383-94d2-2d9d83744e14">…</tr>[22m
+    [2m      - unexpected value "p70.pngU1—ALERTALERT70สรุปจำลอง p7021172.19.0.6:8002727fc33f35f3d98903a722/12/2569 08:42:15"[22m
+
+
+      511 |   const newest=rows.first(); await expect(newest).toHaveAttribute('data-item','p70.png');
+      512 |   for(const key of ['data-item','data-unit','data-urgent','data-status','data-original-status','data-seq','data-attempts','data-upstream','data-request-id']) await expect(newest).toHaveAttribute(key,/.*\S.*/);
+    > 513 |   await expect(newest).toContainText('damaged'); await expect(newest).toContainText('70'); await expect(newest).toContainText('สรุปจำลอง p70');
+          |                        ^
+      514 |   await expect(rows.nth(1)).toHaveAttribute('data-item','p10.png');
+      515 | });
+      516 | test('TC-FR15-1 telemetry-pending และ upstream-row', async ({ page }) => {
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:513:24
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-fix-out/tc-TC-FR10-1-attribute-ครบและรายการใหม่อยู่บน/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-fix-out/tc-TC-FR10-1-attribute-ครบและรายการใหม่อยู่บน/error-context.md
+
+  4) e2e/tc.spec.js:516:1 › TC-FR15-1 telemetry-pending และ upstream-row ───────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveCount[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator:  getByTestId('upstream-row')
+    Expected: [32m2[39m
+    Received: [31m0[39m
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toHaveCount" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('upstream-row')[22m
+    [2m    9 × locator resolved to 0 elements[22m
+    [2m      - unexpected value "0"[22m
+
+
+      518 |   await upload(page,['p10.png','p45.png']); await upload(page,['p10.png'],true);
+      519 |   await login(page,'admin1'); await page.goto('/telemetry'); await expect(page.getByTestId('telemetry-pending')).toHaveText('2');
+    > 520 |   await expect(page.getByTestId('upstream-row')).toHaveCount(2);
+          |                                                  ^
+      521 |   await pause(page,false); await login(page,'staff1'); await waitDoneCount(page,3); await login(page,'admin1'); await page.goto('/telemetry');
+      522 |   const upstreams=await page.getByTestId('upstream-row').all();
+      523 |   for(const row of upstreams) { await expect(row).toHaveAttribute('data-state','up'); expect(Number(await row.getAttribute('data-count'))).toBeGreaterThan(0); }
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:520:50
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../../pwB-fix-out/tc-TC-FR15-1-telemetry-pending-และ-upstream-row/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../../pwB-fix-out/tc-TC-FR15-1-telemetry-pending-และ-upstream-row/error-context.md
+
+  4 failed
+    e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ────────────────────
+    e2e/tc.spec.js:439:1 › TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red ──────────────────────────────
+    e2e/tc.spec.js:508:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน ──────────────────────────────
+    e2e/tc.spec.js:516:1 › TC-FR15-1 telemetry-pending และ upstream-row ────────────────────────────
+  11 passed (3.6m)

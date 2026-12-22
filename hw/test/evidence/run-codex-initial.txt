@@ -1,0 +1,219 @@
+
+Running 67 tests using 1 worker
+
+(node:20271) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20271) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+  ✓   1 test/e2e/tc.spec.js:186:4 › TC-R1-1 p39.png ต้อง WARN (5.6s)
+
+  ✓   2 test/e2e/tc.spec.js:186:4 › TC-R1-2 p40.png ต้อง WARN (5.4s)
+
+  ✓   3 test/e2e/tc.spec.js:186:4 › TC-R1-3 p41.png ต้อง WARN (5.5s)
+
+  ✓   4 test/e2e/tc.spec.js:186:4 › TC-R1-4 p69.png ต้อง WARN (5.7s)
+
+  ✓   5 test/e2e/tc.spec.js:186:4 › TC-R1-5 p70.png ต้อง ALERT (5.3s)
+
+  ✓   6 test/e2e/tc.spec.js:186:4 › TC-R1-6 p71.png ต้อง ALERT (5.2s)
+
+  ✓   7 test/e2e/tc.spec.js:186:4 › TC-R2-1 p34.png ต้อง OK (5.1s)
+
+  ✓   8 test/e2e/tc.spec.js:186:4 › TC-R2-2 p35.png ต้อง WARN (5.4s)
+
+  ✓   9 test/e2e/tc.spec.js:186:4 › TC-R2-3 p36.png ต้อง WARN (5.3s)
+
+  ✓  10 test/e2e/tc.spec.js:186:4 › TC-R3-1 p10_w59.png ต้อง OK (5.3s)
+
+  ✓  11 test/e2e/tc.spec.js:186:4 › TC-R3-2 p10_w60.png ต้อง OK (5.1s)
+
+  ✓  12 test/e2e/tc.spec.js:186:4 › TC-R3-3 p10_w61.png ต้อง INVALID (5.3s)
+
+  ✓  13 test/e2e/tc.spec.js:186:4 › TC-R4-1 p10_s99.png ต้อง INVALID (5.2s)
+
+  ✓  14 test/e2e/tc.spec.js:186:4 › TC-R4-2 p10_s100.png ต้อง OK (5.4s)
+
+  ✓  15 test/e2e/tc.spec.js:186:4 › TC-R4-3 p10_s101.png ต้อง OK (5.3s)
+
+  ✓  16 test/e2e/tc.spec.js:186:4 › TC-PRI-1 p90_w61.png ต้อง INVALID (5.3s)
+
+  ✓  17 test/e2e/tc.spec.js:186:4 › TC-PRI-2 p90_s99.png ต้อง INVALID (5.2s)
+
+  ✓  18 test/e2e/tc.spec.js:186:4 › TC-PRI-3 p90.png ต้อง ALERT (5.5s)
+
+  ✓  19 test/e2e/tc.spec.js:190:1 › TC-R2-4 p64/p65/p66 ต้อง WARN (5.6s)
+
+  ✓  20 test/e2e/tc.spec.js:194:1 › TC-SUM-1 สรุปสถานะและ top 3 ของชุด (2.7s)
+
+  ✘  21 test/e2e/tc.spec.js:207:1 › TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq (2.7s)
+(node:26303) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26303) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+  ✓  22 test/e2e/tc.spec.js:217:1 › TC-SUM-3 ชุด 2 รายการแสดง top 2 (4.2s)
+
+  ✓  23 test/e2e/tc.spec.js:224:1 › TC-MOCK-1 ชื่อ house.png ใช้ค่าเริ่ม p10 (5.3s)
+
+  ✓  24 test/e2e/tc.spec.js:228:1 › TC-MOCK-2 p49/p50 ต้อง WARN (5.2s)
+
+  ✓  25 test/e2e/tc.spec.js:232:1 › TC-MOCK-3 p0 ต้อง OK และ p100 ต้อง ALERT (5.4s)
+
+  ✓  26 test/e2e/tc.spec.js:239:35 › TC-G1-0 จำนวนไฟล์ 0 (1.8s)
+
+  ✓  27 test/e2e/tc.spec.js:239:35 › TC-G1-1 จำนวนไฟล์ 1 (1.8s)
+
+  ✓  28 test/e2e/tc.spec.js:239:35 › TC-G1-2 จำนวนไฟล์ 2 (1.8s)
+
+  ✓  29 test/e2e/tc.spec.js:239:35 › TC-G1-29 จำนวนไฟล์ 29 (2.0s)
+
+  ✓  30 test/e2e/tc.spec.js:239:35 › TC-G1-30 จำนวนไฟล์ 30 (2.4s)
+
+  ✓  31 test/e2e/tc.spec.js:239:35 › TC-G1-31 จำนวนไฟล์ 31 (1.9s)
+
+  ✓  32 test/e2e/tc.spec.js:252:1 › TC-G2-1 รับ 5MB พอดีและปฏิเสธ 1 byte เกินแบบ atomic (4.1s)
+
+  ✓  33 test/e2e/tc.spec.js:261:1 › TC-G2-2 magic bytes ปฏิเสธ fake PNG และชนิด GIF/PDF (3.1s)
+
+  ✓  34 test/e2e/tc.spec.js:268:1 › TC-G2-3 รับ JPG และ PNG ในชุดเดียว (5.3s)
+
+  ✓  35 test/e2e/tc.spec.js:273:1 › TC-G3-1 ชุดด่วนรับ 5 และปฏิเสธ 6 ทั้งชุด (2.7s)
+
+  ✓  36 test/e2e/tc.spec.js:280:1 › TC-G3-2 ชุดด่วน 4 รายการรับและ data-urgent=true (2.3s)
+
+  ✓  37 test/e2e/tc.spec.js:285:1 › TC-G4-1 dispatcher จัดลำดับ 4:1 ตาม seq 1–20 (5.2s)
+
+  ✓  38 test/e2e/tc.spec.js:297:1 › TC-G4-2 ไม่มีงานปกติรอ urgent ติดกัน 6 รายการ (3.3s)
+
+  ✓  39 test/e2e/tc.spec.js:305:1 › TC-G4-3 selector streak 3/4 (928ms)
+
+  ✓  40 test/e2e/tc.spec.js:308:1 › TC-G5-1 จำกัด retry ไม่เกิน 3 ครั้ง (5.6s)
+
+  ✓  41 test/e2e/tc.spec.js:318:1 › TC-G5-2 timeout 59/60/61 วินาที (1.0s)
+
+  ✓  42 test/e2e/tc.spec.js:325:1 › TC-G5-3 bad JSON/label → answer null และ ERROR หลัง 3 ครั้ง (1.5s)
+
+  ✘  43 test/e2e/tc.spec.js:334:1 › TC-G6-1 เพดานคิวและ Retry-After 199/200/201 (12.7s)
+(node:31240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+  ✓  44 test/e2e/tc.spec.js:346:1 › TC-G6-2 Retry-After 207/208/209 = 60/60/120 (6.7s)
+
+  ✘  45 test/e2e/tc.spec.js:356:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim (2.1m)
+
+
+  1) test/e2e/tc.spec.js:207:1 › TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq ───────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('batch-summary-top')
+    Expected substring: not [32m"p20.png"[39m
+    Error: strict mode violation: getByTestId('batch-summary-top') resolved to 3 elements:
+        1) <li data-seq="1" data-rank="1" data-p-pct="80" data-item="p80_a.png" data-testid="batch-summary-top">…</li> aka getByText('1.p80_a.pngp_pct 80สรุปจำลอง')
+        2) <li data-seq="2" data-rank="2" data-p-pct="80" data-item="p80_b.png" data-testid="batch-summary-top">…</li> aka getByText('2.p80_b.pngp_pct 80สรุปจำลอง')
+        3) <li data-seq="3" data-rank="3" data-p-pct="80" data-item="p80_c.png" data-testid="batch-summary-top">…</li> aka getByText('3.p80_c.pngp_pct 80สรุปจำลอง')
+
+    Call log:
+    [2m  - Expect "not toContainText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('batch-summary-top')[22m
+
+
+      213 |   await expect(top.nth(1)).toHaveAttribute('data-item','p80_b.png');
+      214 |   await expect(top.nth(2)).toHaveAttribute('data-item','p80_c.png');
+    > 215 |   await expect(top).not.toContainText('p20.png');
+          |                         ^
+      216 | });
+      217 | test('TC-SUM-3 ชุด 2 รายการแสดง top 2', async ({ page }) => {
+      218 |   await reset(page); await login(page);
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:215:25
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-SUM-2-p-pct-เท่ากันเรียงตาม-data-seq/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-SUM-2-p-pct-เท่ากันเรียงตาม-data-seq/error-context.md
+
+  2) test/e2e/tc.spec.js:334:1 › TC-G6-1 เพดานคิวและ Retry-After 199/200/201 ───────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoHaveText[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: getByTestId('telemetry-pending')
+    Expected: [32m"200"[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toHaveText" with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('telemetry-pending')[22m
+
+
+      342 |   expect((await resultData(page)).count).toBe(200);
+      343 |   expect((await upload(page,Array(5).fill('p10.png'),true)).response.status()).toBe(201);
+    > 344 |   await page.goto('/telemetry'); await expect(page.getByTestId('telemetry-pending')).toHaveText('200');
+          |                                                                                      ^
+      345 | });
+      346 | test('TC-G6-2 Retry-After 207/208/209 = 60/60/120', async ({ page }) => {
+      347 |   await reset(page); await login(page); await pause(page,true);
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:344:86
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G6-1-เพดานคิวและ-Retry-After-199-200-201/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/test-e2e-tc-TC-G6-1-เพดานคิวและ-Retry-After-199-200-201/error-context.md
+
+  3) test/e2e/tc.spec.js:356:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ──────────────
+
+    Test was interrupted.
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+    [2m  - waiting for getByTestId('override-open').first()[22m
+    [2m    - locator resolved to <button type="button" data-testid="override-open" class="btn btn-sm btn-ghost">แก้ผล</button>[22m
+    [2m  - attempting click action[22m
+    [2m    2 × waiting for element to be visible, enabled and stable[22m
+    [2m      - element is visible, enabled and stable[22m
+    [2m      - scrolling into view if needed[22m
+    [2m      - done scrolling[22m
+    [2m      - <div class="modal-backdrop">…</div> intercepts pointer events[22m
+    [2m    - retrying click action[22m
+    [2m    - waiting 20ms[22m
+    [2m    2 × waiting for element to be visible, enabled and stable[22m
+    [2m      - element is visible, enabled and stable[22m
+    [2m      - scrolling into view if needed[22m
+    [2m      - done scrolling[22m
+    [2m      - <div class="modal-backdrop">…</div> intercepts pointer events[22m
+    [2m    - retrying click action[22m
+    [2m      - waiting 100ms[22m
+    [2m    217 × waiting for element to be visible, enabled and stable[22m
+    [2m        - element is visible, enabled and stable[22m
+    [2m        - scrolling into view if needed[22m
+    [2m        - done scrolling[22m
+    [2m        - <div class="modal-backdrop">…</div> intercepts pointer events[22m
+    [2m      - retrying click action[22m
+    [2m        - waiting 500ms[22m
+
+
+      362 |   await expect(page.getByTestId('override-error')).toBeVisible(); await expect(row).toHaveAttribute('data-status','WARN');
+      363 |   for (const [reason,status] of [[' 1234567890 ','OK'],[' 12345678901 ','WARN'],['ตรวจภาพซ้ำแล้ว','OK']]) {
+    > 364 |     await page.getByTestId('override-open').first().click(); await page.getByTestId('override-status').selectOption(status);
+          |                                                     ^
+      365 |     await page.getByTestId('override-reason').fill(reason); await page.getByTestId('override-submit').click();
+      366 |     await expect(row).toHaveAttribute('data-status',status); await expect(row).toHaveAttribute('data-original-status','WARN');
+      367 |   }
+        at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:364:53
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/test-e2e-tc-TC-G8-1-เหตุผล-c114d--10-11-code-point-หลัง-trim/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    test/e2e/tc.spec.js:207:1 › TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq ────────────────────────────
+    test/e2e/tc.spec.js:334:1 › TC-G6-1 เพดานคิวและ Retry-After 199/200/201 ────────────────────────
+  1 interrupted
+    test/e2e/tc.spec.js:356:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim ───────────────
+  22 did not run
+  42 passed (5.5m)

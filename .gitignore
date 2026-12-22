@@ -24,3 +24,5 @@ node_modules/
 __pycache__/
 *.pyc
 .venv/
+# exam: nginx API key include files
+api_key*

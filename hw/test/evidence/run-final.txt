@@ -1,0 +1,142 @@
+
+Running 67 tests using 1 worker
+
+
+  ✓   1 e2e/tc.spec.js:188:4 › TC-R1-1 p39.png ต้อง WARN (5.4s)
+
+  ✓   2 e2e/tc.spec.js:188:4 › TC-R1-2 p40.png ต้อง WARN (5.1s)
+
+  ✓   3 e2e/tc.spec.js:188:4 › TC-R1-3 p41.png ต้อง WARN (5.2s)
+
+  ✓   4 e2e/tc.spec.js:188:4 › TC-R1-4 p69.png ต้อง WARN (5.2s)
+
+  ✓   5 e2e/tc.spec.js:188:4 › TC-R1-5 p70.png ต้อง ALERT (5.2s)
+
+  ✓   6 e2e/tc.spec.js:188:4 › TC-R1-6 p71.png ต้อง ALERT (5.3s)
+
+  ✓   7 e2e/tc.spec.js:188:4 › TC-R2-1 p34.png ต้อง OK (5.2s)
+
+  ✓   8 e2e/tc.spec.js:188:4 › TC-R2-2 p35.png ต้อง WARN (5.3s)
+
+  ✓   9 e2e/tc.spec.js:188:4 › TC-R2-3 p36.png ต้อง WARN (5.3s)
+
+  ✓  10 e2e/tc.spec.js:188:4 › TC-R3-1 p10_w59.png ต้อง OK (5.3s)
+
+  ✓  11 e2e/tc.spec.js:188:4 › TC-R3-2 p10_w60.png ต้อง OK (5.2s)
+
+  ✓  12 e2e/tc.spec.js:188:4 › TC-R3-3 p10_w61.png ต้อง INVALID (5.2s)
+
+  ✓  13 e2e/tc.spec.js:188:4 › TC-R4-1 p10_s99.png ต้อง INVALID (5.2s)
+
+  ✓  14 e2e/tc.spec.js:188:4 › TC-R4-2 p10_s100.png ต้อง OK (5.2s)
+
+  ✓  15 e2e/tc.spec.js:188:4 › TC-R4-3 p10_s101.png ต้อง OK (5.2s)
+
+  ✓  16 e2e/tc.spec.js:188:4 › TC-PRI-1 p90_w61.png ต้อง INVALID (5.0s)
+
+  ✓  17 e2e/tc.spec.js:188:4 › TC-PRI-2 p90_s99.png ต้อง INVALID (5.2s)
+
+  ✓  18 e2e/tc.spec.js:188:4 › TC-PRI-3 p90.png ต้อง ALERT (5.1s)
+
+  ✓  19 e2e/tc.spec.js:192:1 › TC-R2-4 p64/p65/p66 ต้อง WARN (5.2s)
+
+  ✓  20 e2e/tc.spec.js:196:1 › TC-SUM-1 สรุปสถานะและ top 3 ของชุด (2.6s)
+
+  ✓  21 e2e/tc.spec.js:209:1 › TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq (2.6s)
+
+  ✓  22 e2e/tc.spec.js:219:1 › TC-SUM-3 ชุด 2 รายการแสดง top 2 (2.6s)
+
+  ✓  23 e2e/tc.spec.js:226:1 › TC-MOCK-1 ชื่อ house.png ใช้ค่าเริ่ม p10 (5.3s)
+
+  ✓  24 e2e/tc.spec.js:230:1 › TC-MOCK-2 p49/p50 ต้อง WARN (5.3s)
+
+  ✓  25 e2e/tc.spec.js:234:1 › TC-MOCK-3 p0 ต้อง OK และ p100 ต้อง ALERT (5.3s)
+
+  ✓  26 e2e/tc.spec.js:241:35 › TC-G1-0 จำนวนไฟล์ 0 (1.8s)
+
+  ✓  27 e2e/tc.spec.js:241:35 › TC-G1-1 จำนวนไฟล์ 1 (1.6s)
+
+  ✓  28 e2e/tc.spec.js:241:35 › TC-G1-2 จำนวนไฟล์ 2 (1.7s)
+
+  ✓  29 e2e/tc.spec.js:241:35 › TC-G1-29 จำนวนไฟล์ 29 (1.8s)
+
+  ✓  30 e2e/tc.spec.js:241:35 › TC-G1-30 จำนวนไฟล์ 30 (2.3s)
+
+  ✓  31 e2e/tc.spec.js:241:35 › TC-G1-31 จำนวนไฟล์ 31 (1.8s)
+
+  ✓  32 e2e/tc.spec.js:254:1 › TC-G2-1 รับ 5MB พอดีและปฏิเสธ 1 byte เกินแบบ atomic (3.8s)
+
+  ✓  33 e2e/tc.spec.js:263:1 › TC-G2-2 magic bytes ปฏิเสธ fake PNG และชนิด GIF/PDF (3.0s)
+
+  ✓  34 e2e/tc.spec.js:270:1 › TC-G2-3 รับ JPG และ PNG ในชุดเดียว (5.4s)
+
+  ✓  35 e2e/tc.spec.js:275:1 › TC-G3-1 ชุดด่วนรับ 5 และปฏิเสธ 6 ทั้งชุด (3.0s)
+
+  ✓  36 e2e/tc.spec.js:282:1 › TC-G3-2 ชุดด่วน 4 รายการรับและ data-urgent=true (2.1s)
+
+  ✓  37 e2e/tc.spec.js:287:1 › TC-G4-1 dispatcher จัดลำดับ 4:1 ตาม seq 1–20 (5.0s)
+
+  ✓  38 e2e/tc.spec.js:299:1 › TC-G4-2 ไม่มีงานปกติรอ urgent ติดกัน 6 รายการ (3.4s)
+
+  ✓  39 e2e/tc.spec.js:307:1 › TC-G4-3 selector streak 3/4 (940ms)
+
+  ✓  40 e2e/tc.spec.js:310:1 › TC-G5-1 จำกัด retry ไม่เกิน 3 ครั้ง (5.8s)
+
+  ✓  41 e2e/tc.spec.js:320:1 › TC-G5-2 timeout 59/60/61 วินาที (1.1s)
+
+  ✓  42 e2e/tc.spec.js:327:1 › TC-G5-3 bad JSON/label → answer null และ ERROR หลัง 3 ครั้ง (812ms)
+
+  ✓  43 e2e/tc.spec.js:336:1 › TC-G6-1 เพดานคิวและ Retry-After 199/200/201 (7.0s)
+
+  ✓  44 e2e/tc.spec.js:348:1 › TC-G6-2 Retry-After 207/208/209 = 60/60/120 (5.9s)
+
+  ✓  45 e2e/tc.spec.js:358:1 › TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim (3.8s)
+
+  ✓  46 e2e/tc.spec.js:375:1 › TC-G8-2 staff/admin แก้ผลไม่ได้ (5.3s)
+
+  ✓  47 e2e/tc.spec.js:392:1 › TC-G9-1 ตัวหารอัตรา OK และ total (9.6s)
+
+  ✓  48 e2e/tc.spec.js:401:1 › TC-G9-2 rounding half-up ที่ 49.94/49.95/49.96 (783ms)
+
+  ✓  49 e2e/tc.spec.js:408:1 › TC-G9-3 Bangkok day boundary และ report-date (1.9s)
+
+  ✓  50 e2e/tc.spec.js:423:1 › TC-G10-1 167/335 = 49.9 เป็น red และไม่แบ่งหน้า (48.3s)
+
+  ✓  51 e2e/tc.spec.js:429:1 › TC-G10-2 1/2 = 50.0 ไม่เป็น red (2.9s)
+
+  ✓  52 e2e/tc.spec.js:434:1 › TC-G10-3 168/335 = 50.1 ไม่เป็น red (52.0s)
+
+  ✓  53 e2e/tc.spec.js:439:1 › TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red (3.6s)
+
+  ✓  54 e2e/tc.spec.js:450:1 › TC-G11-1 CSV header และค่าทุกช่องตรงกับ U1/U2 (4.1s)
+
+  ✓  55 e2e/tc.spec.js:460:1 › TC-G12-1 login ครบ 4 บัญชีและรหัสผิด (3.0s)
+
+  ✓  56 e2e/tc.spec.js:468:1 › TC-G12-2 staff2 ไม่เห็น U1 และ reviewer เห็นทุกหน่วย (4.7s)
+
+  ✓  57 e2e/tc.spec.js:481:1 › TC-G12-3 admin ดู /telemetry อย่างเดียว (2.0s)
+
+  ✓  58 e2e/tc.spec.js:486:1 › TC-G12-4 staff1/reviewer1 ถูกกันหน้านอกสิทธิ์ (2.1s)
+
+  ✓  59 e2e/tc.spec.js:490:1 › TC-FR4-1 S/W/P จากพิกเซล RGB จริง (2.3s)
+
+  ✓  60 e2e/tc.spec.js:496:1 › TC-FR6-1 คำขอโมเดลและ X-Request-Id/X-Upstream (2.2s)
+
+  ✓  61 e2e/tc.spec.js:512:1 › TC-FR10-1 attribute ครบและรายการใหม่อยู่บน (2.5s)
+
+  ✓  62 e2e/tc.spec.js:520:1 › TC-FR15-1 telemetry-pending และ upstream-row (3.8s)
+
+  ✓  63 e2e/tc.spec.js:530:1 › TC-FR16-1 build-stamp ทุกหน้า (3.2s)
+
+  ✓  64 e2e/tc.spec.js:543:1 › TC-FR18-1 BUG_MODE=0 conform และ BUG_MODE=1 มี 3 fault (1.3s)
+
+  ✓  65 e2e/tc.spec.js:546:1 › TC-LB-1 30 รายการเสร็จใน 60 วินาทีผ่าน 2 upstream (6.1s)
+
+  ✓  66 e2e/tc.spec.js:558:1 › TC-FO-1 failover mock ส่ง 20 รายการและตรวจ upstream down (30.4s)
+
+  ✓  67 e2e/tc.spec.js:577:1 › TC-FR19-1 artifacts pipeline AI และ quality/SLO (708ms)
+
+  Slow test file: e2e/tc.spec.js (6.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  67 passed (6.4m)
+exit=0

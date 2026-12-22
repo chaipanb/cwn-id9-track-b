@@ -1,0 +1,5 @@
+services:
+  web:
+    ports: !override ["3431:3430"]
+  nginx:
+    ports: !override ["8081:8080"]

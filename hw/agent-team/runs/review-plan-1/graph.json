@@ -1,0 +1,27 @@
+{
+ "goal": "D3 ตรวจไขว้ Test Plan (ผู้ตรวจ Claude ต่างค่ายจากผู้เขียน Codex) ทั้ง 2 แทร็ก",
+ "defaults": {
+  "difficulty": 3,
+  "timeout": 2400
+ },
+ "nodes": [
+  {
+   "id": "RA",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9a-sitegate/app",
+   "timeout": 2400,
+   "account": "yolo",
+   "prompt": "You are the D3 cross-vendor reviewer (Claude, Anthropic, account yolo1) of a Test Plan written by Codex (OpenAI, account cyolo1). Target: test/TEST-PLAN.md and test/CHARTERS.md for SiteGate (Track A, problem 7). Ground truth: /workspace/hw9a/spec/README.md (phase D rows ~440-460 and rubric ~985-1000), /workspace/hw9a/spec/07_sitegate.md (thresholds, business rules, minimum required TCs), /workspace/hw9a/docs/REQUIREMENTS.md, USER-STORIES.md, TEST-DATA.md, and test/e2e/tc.spec.js. DO NOT read /workspace/hw9a/docs/BUGS-SECRET.md. Check: every minimum TC from the problem file present and marked; every FR and BR traced; threshold/boundary values copied exactly from the problem file (off-by-one at each boundary); expected results concrete (data-testid/status/HTTP code); numeric exit criteria; >=30 TC; automation mapping matches real test names in tc.spec.js; charters >=4 with Explore/With/To discover. Then write test/PLAN-REVIEW.md in Thai with header lines: 'ผู้ตรวจ: Claude (Anthropic) — CLI claude — บัญชี yolo1 — run_id review-plan-1 node RA' and 'ผู้เขียนแผน: Codex (OpenAI) — CLI codex — บัญชี cyolo1 — run_id qa-docs-1 node QA'; a findings table: id (PR-xx), severity (สูง/กลาง/ต่ำ), location (section/TC id), finding, evidence (spec line quote), fix. FIX every high-severity finding directly in test/TEST-PLAN.md (and medium ones if cheap), and in PLAN-REVIEW.md add column 'ผลการแก้' saying exactly what changed (e.g. 'แก้แล้ว: TC-G3-2 เปลี่ยนค่าขอบ 70→69'). Do not modify app code or tests. Add a short summary: counts per severity, all high fixed yes/no. Report the counts."
+  },
+  {
+   "id": "RB",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9b-stormeye/app",
+   "timeout": 2400,
+   "account": "yolo",
+   "prompt": "You are the D3 cross-vendor reviewer (Claude, Anthropic, account yolo1) of a Test Plan written by Codex (OpenAI, account cyolo1). Target: test/TEST-PLAN.md and test/CHARTERS.md for StormEye (Track B, problem 6). Ground truth: /workspace/hw9b/spec/README.md (phase D rows ~440-460 and rubric ~985-1000), /workspace/hw9b/spec/06_stormeye.md (thresholds, business rules, minimum required TCs), /workspace/hw9b/docs/REQUIREMENTS.md, USER-STORIES.md, TEST-DATA.md, and the Playwright suite under test/e2e/. DO NOT read /workspace/hw9b/docs/BUGS-SECRET.md. Check: every minimum TC from the problem file present and marked; every FR and BR traced; threshold/boundary values copied exactly from the problem file (off-by-one at each boundary); expected results concrete (data-testid/status/HTTP code); numeric exit criteria; >=30 TC; automation mapping matches real test names in test/e2e; charters >=4 with Explore/With/To discover. Then write test/PLAN-REVIEW.md in Thai with header lines: 'ผู้ตรวจ: Claude (Anthropic) — CLI claude — บัญชี yolo1 — run_id review-plan-1 node RB' and 'ผู้เขียนแผน: Codex (OpenAI) — CLI codex — บัญชี cyolo1 — run_id qa-docs-1 node QB'; a findings table: id (PR-xx), severity (สูง/กลาง/ต่ำ), location (section/TC id), finding, evidence (spec line quote), fix. FIX every high-severity finding directly in test/TEST-PLAN.md (and medium ones if cheap), and in PLAN-REVIEW.md add column 'ผลการแก้' saying exactly what changed. Do not modify app code or tests. Add a short summary: counts per severity, all high fixed yes/no. Report the counts."
+  }
+ ]
+}

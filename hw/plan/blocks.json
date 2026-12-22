@@ -1,0 +1,85 @@
+{
+  "goal": "สร้างระบบ StormEye (แทร็ก B ข้อ 6 · ป้ายเครื่อง hw-9b-yxyyt5 · nonce yxyyt5ohpmon · SEED 710101772) ครบ: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + โหมดจำลอง NGINX/mock-ai พอร์ต 3430 ตาม /workspace/hw9b/docs/DESIGN.md, ชุด AI เทรน Qwen3-VL-2B-Instruct + LoRA (หยุดเองไม่เกิน 15 นาที), GPU Serving vLLM 1 replica ต่อ GPU (8001 / 8002) + NGINX c1/c2/c3, Benchmark แบบ streaming (eval/loadgen/failover), Live Training Dashboard, สคริปต์รันอัตโนมัติบนเครื่องเช่า และชุดทดสอบ Playwright ≥30 Test Case",
+  "name": "hw9b-stormeye",
+  "blocks": [
+    {
+      "id": "B01", "title": "โครงโปรเจกต์ Docker Compose, .env.example และ Next.js scaffold", "size": "S",
+      "depends_on": [], "skill": "cyolo", "difficulty": 2, "output": "docker-compose.yml",
+      "done": "docker-compose.yml มี 5 service ชื่อ web (พอร์ต 3430), db, nginx, mock-ai-0, mock-ai-1 และ .env.example (AI_MODE=mock, ENABLE_TEST_API=1, TEST_KEY=hw-test-key, BUG_MODE=0, MOCK_DELAY_MS=200, STUDENT_TAG=hw-9b-yxyyt5) พร้อม web/package.json, web/Dockerfile, tsconfig.json, next.config.mjs, .gitignore ที่กัน .env",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md (ส่วนข้อกำหนดของเว็บเพื่อการตรวจ) และ /workspace/hw9b/ref/app/docker-compose.yml: เปิดเว็บที่พอร์ต 3430, mount ./logs สำหรับ nginx_access.log, cp .env.example .env && docker compose up -d --build รันได้ทันทีและ /api/health ตอบภายใน 600 วินาที, ติดตั้งไลบรารีอ่านพิกเซลภาพ (เช่น sharp หรือ pngjs+jpeg-js) ใน web สำหรับคำนวณ S และ W ห้ามใส่ secret จริง"
+    },
+    {
+      "id": "B02", "title": "โลโก้ StormEye (PNG)", "size": "S",
+      "depends_on": [], "skill": "image", "difficulty": 1, "output": "web/public/logo.png",
+      "done": "ไฟล์ PNG โลโก้ StormEye รูปดวงตากับวงพายุมุมมองดาวเทียม โทนน้ำเงินเข้มและฟ้า เรียบสะอาด ใช้บนแถบนำทางได้",
+      "detail": "โลโก้สี่เหลี่ยมจัตุรัสแบบ flat icon สำหรับเว็บประเมินความเสียหายของอาคารหลังพายุ ไม่มีข้อความ พื้นหลังเรียบ"
+    },
+    {
+      "id": "B03", "title": "PostgreSQL Schema, Migration และ Seed บัญชีทดสอบ", "size": "M",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 2, "output": "web/db/schema.sql",
+      "done": "web/db/schema.sql, migrate.ts, seed.ts และ web/lib/db.ts ครบทุกตารางตาม ER ใน DESIGN.md และ seed หน่วย U1/U2 กับ 4 บัญชี (staff1 U1, staff2 U2, reviewer1, admin1 รหัส Hw-test-pass) แบบ idempotent รันอัตโนมัติตอน web start",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md (ER): ตาราง units, users, sessions, batches, items (status, original_status, seq, attempts, urgent, submit_date Asia/Bangkok, file name, image bytes, S, W_pct ข้อมูลเมฆ, raw text, logprobs, label, p_pct, summary_th, summary_len, x_upstream, x_request_id), overrides (append-only), dispatcher_state (paused, next_seq, urgent_streak), upstream_stats และดัชนี Outbox"
+    },
+    {
+      "id": "B04", "title": "กติกา R1-R4, conf/p_pct, เมฆ/ขนาดภาพ, G1-G12, BUG_MODE=1 และ Unit Tests", "size": "M",
+      "depends_on": ["B01"], "skill": "review", "worker": "yolo", "max_rounds": 2, "difficulty": 3, "output": "web/lib/rules.ts",
+      "done": "web/lib/rules.ts เป็นแหล่งเดียวของกติกา R1-R4 StormEye + G7, conf_pct = floor(exp(ผลรวม logprob ของ token ค่า label)*100), p_pct, ฟังก์ชันคำนวณ S (ด้านสั้น) และ W (พิกเซล R,G,B ≥230) จากไฟล์ภาพจริงทั้ง PNG/JPG, เมฆเมื่อ W*100 > 60*P, G1-G3, G6 Retry-After, G8, G9, G10 (ต่ำกว่า 50.0 แดง) และ BUG_MODE=1 (3 บั๊กตาม BUGS-SECRET.md) พร้อม web/tests/rules.test.ts ที่ตรวจค่าขอบทุกจุดในตารางค่าขอบของ /workspace/hw9b/spec/06_stormeye.md ผ่านครบ",
+      "detail": "อ้างอิง /workspace/hw9b/spec/06_stormeye.md หัวข้อ 4-5 และ /workspace/hw9b/docs/REQUIREMENTS.md, BUGS-SECRET.md: R1 p<40 OK, 40-69 WARN, ≥70 ALERT; R2 35-65 อย่างน้อย WARN; R3 เมฆ INVALID; R4 S<100 INVALID; ลำดับ INVALID>ALERT>WARN>OK เทียบจำนวนเต็ม; รวมฟังก์ชันสร้าง batch-summary (นับต่อสถานะ + summary_th ของ 3 รายการ p_pct สูงสุด เท่ากันเรียงตาม data-seq); บั๊กทำงานเฉพาะ BUG_MODE=1 ห้ามมีคำใบ้"
+    },
+    {
+      "id": "B05", "title": "Mock AI แบบ OpenAI-compatible (mock-ai-0/1) และ NGINX โหมดจำลอง", "size": "S",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 2, "output": "nginx/nginx.conf",
+      "done": "nginx/nginx.conf ใช้ least_conn + proxy_buffering off + proxy_next_upstream error timeout non_idempotent + client_max_body_size 32m + add_header X-Request-Id/X-Upstream + log_format hw ลงท้าย hw-9b-yxyyt5 เขียน logs/nginx_access.log และ mock-ai/server.js ตอบ POST /v1/chat/completions ทั้งแบบ stream และไม่ stream โดยอ่านชื่อไฟล์ p<p_pct> (มีส่วนต่อท้ายได้, ค่าตั้งต้น p10) คืน text {\"label\":...,\"summary_th\":\"สรุปจำลอง p<p_pct>\"} และ logprobs ของ token label ที่ทำให้ conf_pct ได้ค่าตามกติกา (damaged เมื่อ p≥50), poison=500 เสมอ, fail2=500 สองครั้งแรก, MOCK_DELAY_MS, ตรวจ Bearer key",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md (API contract) และ /workspace/hw9b/spec/06_stormeye.md หัวข้อ 4 รูปแบบจำลอง: ชื่อไฟล์ส่งมาใน header X-Item-Name หรือใน message, conf สำหรับ undamaged = (100-p)/100 ดังนั้น logprob = ln(conf) ใส่เป็น token เดียว (ระวังการปัดให้ floor แล้วได้ค่าตรง เช่นใช้ conf = (k+0.5)/100), รองรับ stream_options include_usage"
+    },
+    {
+      "id": "B06", "title": "Outbox Dispatcher (G4 4:1, G5 Retry 3x, Telemetry)", "size": "L",
+      "depends_on": ["B03", "B04", "B05"], "skill": "review", "worker": "yolo", "max_rounds": 2, "difficulty": 3, "output": "web/dispatcher/index.ts",
+      "done": "web/dispatcher/index.ts หยิบงานด้วย FOR UPDATE SKIP LOCKED ตาม G4, data-seq ครั้งแรกเพิ่มทีละ 1, ลองซ้ำ G5 ไม่เกิน 3 ครั้ง (HTTP≠200, เกิน 60 วินาที หรือ JSON แปลงไม่ได้/label ผิด → ERROR หลังครบ), เรียก vLLM แบบ OpenAI chat พร้อมภาพ base64, temperature 0, max_tokens 128, logprobs true, top_logprobs 1, คำนวณ conf_pct จาก token ของค่า label, คิดสถานะด้วย rules.ts (รวม S/W จากไฟล์จริง), บันทึก X-Request-Id/X-Upstream และ upstream_stats; ชุด 30 รายการเสร็จภายใน 60 วินาทีในโหมดจำลอง",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md และ /workspace/hw9b/ref/app/web และ /workspace/hw9b/ref/example_prompt.md: ใช้ system prompt เดียวกับไฟล์ results/train/prompt.md ของบล็อก B09, pause/resume ผ่าน dispatcher_state, X-Upstream หลายค่าคั่นจุลภาค, background loop ใน web container ไม่เพิ่ม service"
+    },
+    {
+      "id": "B07", "title": "Next.js API Routes ทั้งหมด", "size": "L",
+      "depends_on": ["B03", "B04"], "skill": "yolo", "difficulty": 3, "output": "web/app/api/submit/route.ts",
+      "done": "ครบ: /api/health, /api/auth/login|logout|me, /api/submit (atomic G1-G3, G2 magic bytes JPG/PNG ≤ 5,242,880 ไบต์, G6 429 + Retry-After โดย urgent ไม่นับ), /api/results, /api/batches/[id] (batch-summary), /api/results/[id]/override (G8), /api/report และ CSV (G11), /api/telemetry, /api/test/reset, /api/test/dispatcher (X-Test-Key + ENABLE_TEST_API=1)",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md และ REQUIREMENTS.md: ปฏิเสธทั้งชุดโดยไม่บันทึก, pg_advisory_xact_lock สำหรับ G6, RBAC G12 ทุก route, reset ล้างรายการคงบัญชี ตั้ง next_seq=0 เปิด dispatcher, report ใช้วันที่ส่ง Asia/Bangkok และสถานะหลังแก้"
+    },
+    {
+      "id": "B08", "title": "หน้าเว็บ UI ทุกเส้นทาง พร้อม data-testid, batch-summary และ build-stamp", "size": "L",
+      "depends_on": ["B02", "B07"], "skill": "yolo", "difficulty": 3, "output": "web/app/results/page.tsx",
+      "done": "ครบ /login, /submit, /results (หน้าเดียว ≥300 แถว ใหม่อยู่บน + กล่องแก้ผล), หน้ารายละเอียดชุดงานที่มี data-testid=batch-summary, /report (วันนี้ Asia/Bangkok + CSV), /telemetry และ build-stamp ทุกหน้า โดย data-testid และ data-* ตรงตารางส่วนที่ 4 ของข้อกำหนดของเว็บทุกตัว",
+      "detail": "อ้างอิง /workspace/hw9b/docs/DESIGN.md ส่วนที่ 4 และ /workspace/hw9b/spec/06_stormeye.md หัวข้อ 4: result-row มี data-item (ชื่อไฟล์), data-unit, data-urgent, data-status, data-original-status, data-seq, data-attempts, data-upstream, data-request-id และแสดง p_pct กับ summary_th; หลังส่งชุดพาไปหน้าชุดงานที่มี batch-summary; ผู้ไม่มีสิทธิ์ถูกพากลับ /login หรือ 403; ใช้ /logo.png; รีเฟรชอัตโนมัติ"
+    },
+    {
+      "id": "B09", "title": "เตรียมข้อมูล เทรน Qwen3-VL-2B + LoRA (หยุดเอง ≤15 นาที) และวัด Validation", "size": "L",
+      "depends_on": ["B01"], "skill": "yolo", "difficulty": 3, "output": "ai/train/train.py",
+      "done": "มี ai/train/prepare_data.py (ดาวน์โหลด jonathan-roberts1/Satellite-Images-of-Hurricane-Damage ด้วย HF_TOKEN, ลำดับแยกตาม label ตามลำดับในไฟล์, train = ลำดับ 401-2400 ของแต่ละ label รวม 4,000, val = 2401-2650 รวม 500, ห้ามใช้ 1-400 และ ≥2651, สร้าง summary_th จากแม่แบบ 3-5 แบบต่อ label, เขียน split.json {train,val:[{id,sha256}]} และ DATA-CARD.md), results/train/prompt.md, ai/train/train.py (LoRA, seed 710101772 ทุกไลบรารี, หยุดเองที่ TRAIN_MAX_MIN=15, เขียน train-log.csv ทุก step, val-log.csv ทุก epoch, curves.png, train-config.json, model-card.json, adapter ลง ~/hw/results/train/weights/adapter และ adapter.tar.gz) และ ai/train/eval_val.py (val_predictions.jsonl ของ baseline และ trained ผ่าน vLLM + f1_damaged/recall/precision)",
+      "detail": "อ้างอิง /workspace/hw9b/spec/06_stormeye.md หัวข้อ 2-3, 6-7, 10, /workspace/hw9b/spec/README.md หัวข้อรูปแบบของไฟล์ผลและข้อควรระวังบนเครื่องที่เช่า (transformers 5: warmup_steps ไม่ใช่ warmup_ratio, ไม่ตั้ง HF_HUB_OFFLINE ตอนเทรน, ตรวจ nvidia-smi ว่า GPU ว่างหลังปิด vLLM) และโค้ด /workspace/hw9b/ref/lab2_vlm: คำตอบเป็น JSON {\"label\":...,\"summary_th\":...} ช่องเรียงตามนี้, ทุกบรรทัดของ train-log.csv (tag,ts_utc,step,epoch,train_loss,lr,gpu_mem_mb) และ val-log.csv (tag,ts_utc,epoch,step,val_loss,val_metric) มี tag=hw-9b-yxyyt5, ใช้ GPU 1 ใบ (gpus=1 ใน train-config.json)"
+    },
+    {
+      "id": "B10", "title": "GPU Serving: vLLM 2 replica, NGINX c1/c2/c3 และ cluster.sh", "size": "M",
+      "depends_on": ["B01"], "skill": "cyolo", "difficulty": 3, "output": "ai/serving/cluster.sh",
+      "done": "มี ai/serving/cluster.sh (start c1|c2|c3 baseline|trained, stop, kill-gpu1, status) เปิด vLLM Qwen/Qwen3-VL-2B-Instruct พร้อม --enable-lora ใช้ adapter ชื่อ trained (baseline = เรียกโมเดลฐานไม่ใส่ adapter) พอร์ต 8001 CUDA_VISIBLE_DEVICES=0 และ 8002 CUDA_VISIBLE_DEVICES=1, c1 --max-num-seqs 1, c2/c3 --max-num-seqs 256 --gpu-memory-utilization 0.90, ai/serving/nginx.conf (c3: 8001+8002, ตรวจ API key จากไฟล์ include ที่ไม่ commit, least_conn, proxy_buffering off, proxy_next_upstream error timeout non_idempotent, log_format hw ลงท้าย hw-9b-yxyyt5, access_log/error_log warn ที่ /root/hw/results/serving/), nginx_c1.conf และ nginx_c2.conf (8001 อย่างเดียว)",
+      "detail": "อ้างอิง /workspace/hw9b/ref/lab7 และ /workspace/hw9b/ref/app/ai/nginx: ไฟล์ conf ที่ commit ไม่มี key จริง, upstream ทุกตัว 127.0.0.1, ล็อกไฟล์เดียวต่อเนื่องห้ามหมุน, รอ vLLM พร้อมด้วย /health ก่อนคืน, kill-gpu1 หยุดทุก process ของพอร์ต 8002 รวม VLLM::EngineCore"
+    },
+    {
+      "id": "B11", "title": "สคริปต์วัดชุดลับ, Loadgen streaming, Failover, Live Dashboard และ run_gpu.sh อัตโนมัติ", "size": "L",
+      "depends_on": ["B09", "B10"], "skill": "yolo", "difficulty": 3, "output": "ai/bench/loadgen.py",
+      "done": "มี ai/bench/eval_hidden.py (ยิงผ่าน http://127.0.0.1:8080 ตาม ORDER จาก nonce พร้อมกัน 4 คำขอ temperature 0 → quality/baseline_predictions.jsonl และ predictions.jsonl ตาม schema แทร็ก B พร้อม raw.text, raw.logprobs ของ token ค่า label, completion_tokens), ai/bench/loadgen.py (closed-loop stream:true ขั้น 1,2,4,8,16,32,64,128,256,512, warm-up 10s + วัด 60s, ttft_ms, speed_tps, หยุดเมื่อไม่ผ่าน SLO ttft p95≤2000ms และ speed p5≥15.0 และ error<1% 2 ขั้นติด → loadgen_raw.jsonl + summary.json nearest-rank), ai/bench/failover_test.py (90 วินาที หยุด 8002 ที่วินาที 30 นับ stream_broken → failover_timeline.json), app/dashboard/ (เว็บ 1280x720 4 ช่อง + capture.py ทุก 20 วินาที ใช้ storage state จาก env VAST_STATE เบลออีเมล ยอดเงิน key แล้ว scp ขึ้นเครื่องเช่า) และ ai/run_gpu.sh รันทุกช่วงอัตโนมัติพร้อมเขียน ~/hw/PHASE",
+      "detail": "อ้างอิง /workspace/hw9b/spec/README.md หัวข้อ การวัดคุณภาพบนชุดวัดผลลับ, การวัด Serving (แทร็ก B), Failover, ระบบหลักฐาน และรูปแบบของไฟล์ผล: request_id/x_upstream มาจาก header NGINX เท่านั้น, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')), t_first = chunk แรกที่มีข้อความคำตอบ, error รวมสตรีมขาดก่อน [DONE] และ completion_tokens<2, answer=null เมื่อแปลงไม่ได้ ห้ามตัดทิ้ง, ใช้ prompt.md ชุดเดียวทั้ง baseline/trained/loadgen, run_gpu.sh ลำดับ setup→train→eval→serve→load→failover แล้วหยุดรอก่อน teardown"
+    },
+    {
+      "id": "B12", "title": "ชุดทดสอบ Playwright ≥30 Test Case พร้อม GIF", "size": "L",
+      "depends_on": ["B07"], "skill": "cyolo", "difficulty": 3, "output": "test/e2e/tc.spec.js",
+      "done": "test/e2e/ มี Playwright spec ≥30 Test Case (รวม TC-R1-1..6, TC-R2-1..3, TC-R3-1..3, TC-R4-1..3, TC-PRI-1..2, TC-SUM-1, TC-MOCK-1 และ G1-G12) ใช้ data-testid ตามข้อกำหนด, สร้างภาพทดสอบจริงด้วยโค้ด (PNG 100x100 แถวขาว 59/60/61, ภาพเทา 99/100/101x128, ภาพเทา 128x128) ชื่อตามรูปแบบจำลอง, บันทึกวิดีโอแล้วแปลงเป็น evidence/gif/TC-*.gif (10 fps กว้าง 960 ≤3MB ≤20s) และ run-tests.sh",
+      "detail": "อ้างอิง /workspace/hw9b/spec/06_stormeye.md หัวข้อ 9, /workspace/hw9b/docs/TEST-DATA.md และ /workspace/hw9b/ref/example_web/e2e: ใช้ /api/test/reset และ /api/test/dispatcher กับ X-Test-Key: hw-test-key, BASE_URL=http://127.0.0.1:3430, ภาพ R3 ต้องเป็น PNG, ใช้ ffmpeg แปลง webm เป็น gif"
+    },
+    {
+      "id": "B13", "title": "รวมระบบ รัน Docker Compose โหมดจำลอง และ Smoke Test", "size": "M",
+      "depends_on": ["B06", "B08", "B11", "B12"], "skill": "cyolo", "difficulty": 2, "output": "TEST.md",
+      "done": "docker compose up -d --build โหมดจำลองผ่านจริง, GET http://127.0.0.1:3430/api/health ตอบ 200 {\"status\":\"ok\"}, unit tests ผ่าน, smoke test ครบค่าขอบ R1-R4, batch-summary, G1-G12, 2 upstream ใน logs/nginx_access.log และ stop mock-ai-1 แล้วยังได้ผล และบันทึกผลใน TEST.md",
+      "detail": "ตรวจไฟล์ทั้งหมดใน app/ ให้ครบ แก้จุดที่เชื่อมกันไม่ได้ ห้ามใส่ secret จริง ห้ามลบไฟล์ของบล็อกอื่น",
+      "exclusive": true
+    }
+  ]
+}

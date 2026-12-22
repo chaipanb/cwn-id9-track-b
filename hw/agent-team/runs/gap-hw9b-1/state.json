@@ -1,0 +1,113 @@
+{
+ "run_id": "gap-hw9b-1",
+ "mode": "run",
+ "goal": "เติมส่วน GPU ที่ขาดของ StormEye",
+ "created": "2026-12-21T13:59:30+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "G1": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "G1",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9b-stormeye/app",
+    "timeout": 1800,
+    "account": "cyolo",
+    "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9b/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9b/spec/06_stormeye.md, and our design /workspace/hw9b/docs/DESIGN.md. Existing code in /workspace/plans/hw9b-stormeye/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9b-yxyyt5, nonce yxyyt5ohpmon, SEED 710101772, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/train/prepare_data.py (download the HF dataset named in the problem file with HF_TOKEN env, build train/val splits with SEED, never touch hidden_eval) and make sure ai/train/train.py consumes it (read train.py and align paths). Write ai/eval/eval_hidden.py: baseline (base model, no adapter) then trained (LoRA adapter served by vLLM) over hidden_eval/ through NGINX port 8080 in ORDER, prompt/temperature 0/max_tokens 128 identical for both, p_pct from logprobs as the problem defines, writing results/quality/baseline_predictions.jsonl and predictions.jsonl per README schema (request_id/x_upstream from NGINX headers), plus results/train/val_predictions.jsonl (M3). Check ai/serving/cluster.sh to learn how vLLM is started (baseline vs adapter via --enable-lora / lora module name) and align.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T13:59:38+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "เขียนและปรับไฟล์แล้ว:\n\n- [prepare_data.py](/workspace/plans/hw9b-stormeye/app/ai/train/prepare_data.py) ดาวน์โหลดชุด HF ด้วย `HF_TOKEN` และสร้าง `split.json`, JSONL เป้าหมาย และ `DATA-CARD.md` ตามช่วง rank ที่โจทย์กำหนด โดยไม่แตะ `hidden_eval`.\n- [eval_hidden.py](/workspace/plans/hw9b-stormeye/app/ai/eval/eval_hidden.py) ประเมิน baseline แล้ว trained ผ่าน NGINX ตาม ORDER และเขียนผล hidden กับ validation ทั้งสองโมเดล\n- [train.py](/workspace/plans/hw9b-stormeye/app/ai/train/train.py) เขียน `prompt.md` ที่ eval และ loadgen ใช้ร่วมกัน\n- [cluster.sh](/workspace/plans/hw9b-stormeye/app/ai/serving/cluster.sh) ส่ง `X-Request-Id` จาก NGINX เพิ่มเติม\n\nวิธีรันบนเครื่องเช่า:\n\n```bash\necho setup > ~/hw/PHASE\nHF_TOKEN=\"$HF_TOKEN\" python ai/train/prepare_data.py\necho train > ~/hw/PHASE\nHF_TOKEN=\"$HF_TOKEN\" python ai/train/train.py\n# เริ่ม NGINX/vLLM baseline แล้วรัน จากนั้นเริ่ม trained แล้วรันอีกครั้งตามโหมด serving:\npython ai/eval/eval_hidden.py\n```\n\nตรวจผ่าน `py_compile`, `bash -n` และ `--help` ของสคริปต์ใหม่แล้ว ยังไม่ได้รันดาวน์โหลดหรือเรียก GPU ใน workspace นี้",
+   "error": "",
+   "out": "/workspace/.agent-team/gap-hw9b-1/out/G1.md",
+   "ended": "2026-12-21T14:03:51+07:00",
+   "duration_s": 252.9,
+   "review": null
+  },
+  "G2": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "G2",
+    "depends_on": [
+     "G1"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9b-stormeye/app",
+    "timeout": 1800,
+    "account": "cyolo",
+    "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9b/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9b/spec/06_stormeye.md, and our design /workspace/hw9b/docs/DESIGN.md. Existing code in /workspace/plans/hw9b-stormeye/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9b-yxyyt5, nonce yxyyt5ohpmon, SEED 710101772, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/run_gpu.sh: the single orchestrator for the rented machine, phase by phase exactly per README phases table (setup -> train -> eval -> serving/bench c1,c2,c3 + failover -> teardown) with the phase signalling README ระบบหลักฐาน requires for recorder.py, deps install (vllm, peft, transformers), prepare_data, train (TRAIN_MAX_MIN 15), eval, serving via ai/serving/cluster.sh, ai/bench/loadgen.py streaming bench, failover test, adapter.tar.gz packaging, and timelapse MP4 via ffmpeg. Idempotent per phase, stop on error. Also write /workspace/plans/hw9b-stormeye/app/dashboard/ (1280x720 4-panel Live Training Dashboard: Vast panel, nvidia-smi, train loss from train-log.csv, eval progress) served locally and fed via SSH tunnel, plus dashboard/capture.py (Playwright python) capturing every 20 s to JPEG <=150KB and scp'ing each frame to ~/evidence/evidence/live/timelapse/frames/ on the rented machine. Host is Windows (Git Bash + python).",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "G1"
+   ],
+   "planned": "cyolo1",
+   "started": "2026-12-21T14:03:51+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "เพิ่มไฟล์เหล่านี้แล้ว:\n\n- [ai/run_gpu.sh](/workspace/plans/hw9b-stormeye/app/ai/run_gpu.sh) — ตั้งเฟสตาม README, ติดตั้ง dependencies, เตรียมข้อมูล, เทรนโดยตั้ง `TRAIN_MAX_MIN=15`, ประเมินผล, bench `c1/c2/c3`, failover, แพ็ก adapter และทำ timelapse\n- [ai/bench/failover_test.py](/workspace/plans/hw9b-stormeye/app/ai/bench/failover_test.py) — ทดสอบ failover 90 วินาทีและบันทึกผลตาม protocol ของ `loadgen.py`\n- [dashboard/](/workspace/plans/hw9b-stormeye/app/dashboard/) — หน้า dashboard 1280×720, feed จากเครื่องเช่าผ่าน SSH tunnel และ `capture.py` สำหรับจับ JPEG ทุก 20 วินาทีแล้วส่งด้วย `scp`\n\nวิธีเริ่มบนเครื่องเช่า: ตั้ง `EVIDENCE_REPO` และ `C1_COMMAND` แล้วรัน `TRAIN_MAX_MIN=15 ai/run_gpu.sh` โดยวาง recorder ที่ `~/recorder.py` ตาม SHA ที่กำหนด ส่วนเครื่อง Windows ให้เปิด SSH tunnel ตาม [dashboard/README.md](/workspace/plans/hw9b-stormeye/app/dashboard/README.md), รัน `python dashboard/server.py` และ `python dashboard/capture.py` แยกช่วง `train` กับ `eval` โดยใช้ Vast storage state ในไฟล์ส่วนตัว\n\n**ข้อจำกัดของ C1:** โค้ดปัจจุบันไม่มี client สำหรับส่ง 10 รายการแรกผ่านเว็บ จึงต้องกำหนด `C1_COMMAND` พร้อม reverse tunnel ก่อน orchestrator จะทำ C1 ต่อได้ `recorder.py` ไม่ได้ถูกแก้\n\nตรวจผ่าน `bash -n ai/run_gpu.sh` และ `python3 -m py_compile` สำหรับไฟล์ Python ที่เกี่ยวข้องแล้ว ยังไม่ได้รันบนเครื่องเช่าจริง",
+   "error": "",
+   "out": "/workspace/.agent-team/gap-hw9b-1/out/G2.md",
+   "ended": "2026-12-21T14:11:53+07:00",
+   "duration_s": 481.3,
+   "review": null
+  }
+ },
+ "accounts": {
+  "cyolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 8.2s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": "2026-12-21T09:02:31+07:00",
+    "primary": {
+     "used_percent": 0.0,
+     "window_minutes": 43200,
+     "resets": "2027-01-20 09:02"
+    },
+    "week_pct": 0,
+    "plan": "free"
+   }
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "cyolo1"
+ ]
+}

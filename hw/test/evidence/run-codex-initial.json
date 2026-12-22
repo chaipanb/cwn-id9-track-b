@@ -1,0 +1,2576 @@
+{
+  "config": {
+    "rootDir": "/workspace/plans/hw9b-stormeye/app",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/hw9b-stormeye/app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/plans/hw9b-stormeye/app",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test/e2e/tc.spec.js",
+      "file": "test/e2e/tc.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 p39.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5635,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:45:42.093Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-1-p39-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-dfe52d1cfc478872bc8c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R1-2 p40.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5368,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:45:47.939Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-2-p40-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3e47c1782c44c54a626e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R1-3 p41.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5491,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:45:53.342Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-3-p41-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e7eb05a2a55e7cd229ea",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R1-4 p69.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:45:58.865Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-4-p69-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-372ee74d0701b2b3c2b7",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R1-5 p70.png ต้อง ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5302,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:04.609Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-5-p70-png-ต้อง-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-ada29e1916aba2b4f25e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R1-6 p71.png ต้อง ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5166,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:09.933Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R1-6-p71-png-ต้อง-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-46f5aa9ab430c12e20a0",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R2-1 p34.png ต้อง OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5123,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:15.111Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R2-1-p34-png-ต้อง-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-7dcdcaf8ce735d6cd6c0",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R2-2 p35.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:20.254Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R2-2-p35-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-9daa107dece71a8458d3",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R2-3 p36.png ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5327,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:25.695Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R2-3-p36-png-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-2c272f91e33c4b239243",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R3-1 p10_w59.png ต้อง OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:31.043Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R3-1-p10-w59-png-ต้อง-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3534d78239f6c4e55b87",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R3-2 p10_w60.png ต้อง OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5123,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:36.359Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R3-2-p10-w60-png-ต้อง-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-a58888da5d03b77098d5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R3-3 p10_w61.png ต้อง INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5260,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:41.502Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R3-3-p10-w61-png-ต้อง-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-48092c733183e7629514",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R4-1 p10_s99.png ต้อง INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5243,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:46.776Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R4-1-p10-s99-png-ต้อง-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-03ec3d1f044862d46489",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R4-2 p10_s100.png ต้อง OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5360,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:52.049Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R4-2-p10-s100-png-ต้อง-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-529f79b831982936e854",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R4-3 p10_s101.png ต้อง OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5291,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:46:57.427Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R4-3-p10-s101-png-ต้อง-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c1c74476edca1a77651c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-PRI-1 p90_w61.png ต้อง INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5330,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:02.742Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-PRI-1-p90-w61-png-ต้อง-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-ee3e4ed41a7b5ca9b5d6",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-PRI-2 p90_s99.png ต้อง INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5196,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:08.089Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-PRI-2-p90-s99-png-ต้อง-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-18bb0268278fa0a044c7",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-PRI-3 p90.png ต้อง ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5463,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:13.302Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-PRI-3-p90-png-ต้อง-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-4e4341346cfd2798399e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 186,
+          "column": 4
+        },
+        {
+          "title": "TC-R2-4 p64/p65/p66 ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5552,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:18.780Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-R2-4-p64-p65-p66-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-828d350b3c1b72bc506a",
+          "file": "test/e2e/tc.spec.js",
+          "line": 190,
+          "column": 1
+        },
+        {
+          "title": "TC-SUM-1 สรุปสถานะและ top 3 ของชุด",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2729,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:24.352Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-SUM-1-สรุปสถานะและ-top-3-ของชุด/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-981318b7b4d7a224c0ad",
+          "file": "test/e2e/tc.spec.js",
+          "line": 194,
+          "column": 1
+        },
+        {
+          "title": "TC-SUM-2 p_pct เท่ากันเรียงตาม data-seq",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2656,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('batch-summary-top')\nExpected substring: not \u001b[32m\"p20.png\"\u001b[39m\nError: strict mode violation: getByTestId('batch-summary-top') resolved to 3 elements:\n    1) <li data-seq=\"1\" data-rank=\"1\" data-p-pct=\"80\" data-item=\"p80_a.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('1.p80_a.pngp_pct 80สรุปจำลอง')\n    2) <li data-seq=\"2\" data-rank=\"2\" data-p-pct=\"80\" data-item=\"p80_b.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('2.p80_b.pngp_pct 80สรุปจำลอง')\n    3) <li data-seq=\"3\" data-rank=\"3\" data-p-pct=\"80\" data-item=\"p80_c.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('3.p80_c.pngp_pct 80สรุปจำลอง')\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('batch-summary-top')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('batch-summary-top')\nExpected substring: not \u001b[32m\"p20.png\"\u001b[39m\nError: strict mode violation: getByTestId('batch-summary-top') resolved to 3 elements:\n    1) <li data-seq=\"1\" data-rank=\"1\" data-p-pct=\"80\" data-item=\"p80_a.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('1.p80_a.pngp_pct 80สรุปจำลอง')\n    2) <li data-seq=\"2\" data-rank=\"2\" data-p-pct=\"80\" data-item=\"p80_b.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('2.p80_b.pngp_pct 80สรุปจำลอง')\n    3) <li data-seq=\"3\" data-rank=\"3\" data-p-pct=\"80\" data-item=\"p80_c.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('3.p80_c.pngp_pct 80สรุปจำลอง')\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('batch-summary-top')\u001b[22m\n\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:215:25",
+                    "location": {
+                      "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                      "column": 25,
+                      "line": 215
+                    },
+                    "snippet": "  213 |   await expect(top.nth(1)).toHaveAttribute('data-item','p80_b.png');\n  214 |   await expect(top.nth(2)).toHaveAttribute('data-item','p80_c.png');\n> 215 |   await expect(top).not.toContainText('p20.png');\n      |                         ^\n  216 | });\n  217 | test('TC-SUM-3 ชุด 2 รายการแสดง top 2', async ({ page }) => {\n  218 |   await reset(page); await login(page);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                        "column": 25,
+                        "line": 215
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('batch-summary-top')\nExpected substring: not \u001b[32m\"p20.png\"\u001b[39m\nError: strict mode violation: getByTestId('batch-summary-top') resolved to 3 elements:\n    1) <li data-seq=\"1\" data-rank=\"1\" data-p-pct=\"80\" data-item=\"p80_a.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('1.p80_a.pngp_pct 80สรุปจำลอง')\n    2) <li data-seq=\"2\" data-rank=\"2\" data-p-pct=\"80\" data-item=\"p80_b.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('2.p80_b.pngp_pct 80สรุปจำลอง')\n    3) <li data-seq=\"3\" data-rank=\"3\" data-p-pct=\"80\" data-item=\"p80_c.png\" data-testid=\"batch-summary-top\">…</li> aka getByText('3.p80_c.pngp_pct 80สรุปจำลอง')\n\nCall log:\n\u001b[2m  - Expect \"not toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('batch-summary-top')\u001b[22m\n\n\n  213 |   await expect(top.nth(1)).toHaveAttribute('data-item','p80_b.png');\n  214 |   await expect(top.nth(2)).toHaveAttribute('data-item','p80_c.png');\n> 215 |   await expect(top).not.toContainText('p20.png');\n      |                         ^\n  216 | });\n  217 | test('TC-SUM-3 ชุด 2 รายการแสดง top 2', async ({ page }) => {\n  218 |   await reset(page); await login(page);\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:215:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:27.108Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-SUM-2-p-pct-เท่ากันเรียงตาม-data-seq/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-SUM-2-p-pct-เท่ากันเรียงตาม-data-seq/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                    "column": 25,
+                    "line": 215
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-d92370117a30adaf9db2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 207,
+          "column": 1
+        },
+        {
+          "title": "TC-SUM-3 ชุด 2 รายการแสดง top 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4220,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:33.232Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-SUM-3-ชุด-2-รายการแสดง-top-2/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-881f7b12c637b75d2731",
+          "file": "test/e2e/tc.spec.js",
+          "line": 217,
+          "column": 1
+        },
+        {
+          "title": "TC-MOCK-1 ชื่อ house.png ใช้ค่าเริ่ม p10",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:37.611Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-MOCK-1-ชื่อ-house-png-ใช้ค่าเริ่ม-p10/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3135bafb7fef956203b7",
+          "file": "test/e2e/tc.spec.js",
+          "line": 224,
+          "column": 1
+        },
+        {
+          "title": "TC-MOCK-2 p49/p50 ต้อง WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5219,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:42.921Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-MOCK-2-p49-p50-ต้อง-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-24ea3133ebf2c4c0099c",
+          "file": "test/e2e/tc.spec.js",
+          "line": 228,
+          "column": 1
+        },
+        {
+          "title": "TC-MOCK-3 p0 ต้อง OK และ p100 ต้อง ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5373,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:48.158Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-MOCK-3-p0-ต้อง-OK-และ-p100-ต้อง-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-0608647c1c5ce25800a1",
+          "file": "test/e2e/tc.spec.js",
+          "line": 232,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-0 จำนวนไฟล์ 0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:53.553Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-0-จำนวนไฟล์-0/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-fe77d0e0d0792f3de545",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G1-1 จำนวนไฟล์ 1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1825,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:55.371Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-1-จำนวนไฟล์-1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-774a91da566899a02c95",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G1-2 จำนวนไฟล์ 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1832,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:57.214Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-2-จำนวนไฟล์-2/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-6e0a50d9b78452a905a5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G1-29 จำนวนไฟล์ 29",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1977,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:47:59.065Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-29-จำนวนไฟล์-29/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-341fd0e62a873474f9cd",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G1-30 จำนวนไฟล์ 30",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2399,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:01.064Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-30-จำนวนไฟล์-30/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-47ad85466bb0996e1b63",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G1-31 จำนวนไฟล์ 31",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1851,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:03.491Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G1-31-จำนวนไฟล์-31/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-4252ffb2a43bc82dc49f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 239,
+          "column": 35
+        },
+        {
+          "title": "TC-G2-1 รับ 5MB พอดีและปฏิเสธ 1 byte เกินแบบ atomic",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4060,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:05.360Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G2-1-รับ-5M-04aae-ฏิเสธ-1-byte-เกินแบบ-atomic/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-b1f721fa1115c313a1fa",
+          "file": "test/e2e/tc.spec.js",
+          "line": 252,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-2 magic bytes ปฏิเสธ fake PNG และชนิด GIF/PDF",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3052,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:09.437Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G2-2-magic--9cd81-สธ-fake-PNG-และชนิด-GIF-PDF/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-cfb8510536df3d101f7a",
+          "file": "test/e2e/tc.spec.js",
+          "line": 261,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-3 รับ JPG และ PNG ในชุดเดียว",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:12.510Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G2-3-รับ-JPG-และ-PNG-ในชุดเดียว/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-96fb2a66b2c50fffcad0",
+          "file": "test/e2e/tc.spec.js",
+          "line": 268,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 ชุดด่วนรับ 5 และปฏิเสธ 6 ทั้งชุด",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:17.809Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G3-1-ชุดด่วนรับ-5-และปฏิเสธ-6-ทั้งชุด/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-9d1040397246416c2311",
+          "file": "test/e2e/tc.spec.js",
+          "line": 273,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-2 ชุดด่วน 4 รายการรับและ data-urgent=true",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2343,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:20.485Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G3-2-ชุดด่วน-4-รายการรับและ-data-urgent-true/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-39ec04326891c22f80c1",
+          "file": "test/e2e/tc.spec.js",
+          "line": 280,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-1 dispatcher จัดลำดับ 4:1 ตาม seq 1–20",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5239,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:22.842Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G4-1-dispatcher-จัดลำดับ-4-1-ตาม-seq-1–20/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c2bffb14ff3aa58f97c5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 285,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-2 ไม่มีงานปกติรอ urgent ติดกัน 6 รายการ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:28.108Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G4-2-ไม่มีงานปกติรอ-urgent-ติดกัน-6-รายการ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c5ad26b6b1a307354125",
+          "file": "test/e2e/tc.spec.js",
+          "line": 297,
+          "column": 1
+        },
+        {
+          "title": "TC-G4-3 selector streak 3/4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:31.436Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G4-3-selector-streak-3-4/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-03133225a98955e01af9",
+          "file": "test/e2e/tc.spec.js",
+          "line": 305,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-1 จำกัด retry ไม่เกิน 3 ครั้ง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5600,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:32.383Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G5-1-จำกัด-retry-ไม่เกิน-3-ครั้ง/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-385cfd143fd9dcd59c4e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 308,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 timeout 59/60/61 วินาที",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1000,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:38.005Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G5-2-timeout-59-60-61-วินาที/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-ca735fd14e80d16c2380",
+          "file": "test/e2e/tc.spec.js",
+          "line": 318,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-3 bad JSON/label → answer null และ ERROR หลัง 3 ครั้ง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1482,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:39.028Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G5-3-bad-JS-a9e73-null-และ-ERROR-หลัง-3-ครั้ง/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-a37a24bb6310d1453e1d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 325,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-1 เพดานคิวและ Retry-After 199/200/201",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12745,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('telemetry-pending')\nExpected: \u001b[32m\"200\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('telemetry-pending')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('telemetry-pending')\nExpected: \u001b[32m\"200\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('telemetry-pending')\u001b[22m\n\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:344:86",
+                    "location": {
+                      "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                      "column": 86,
+                      "line": 344
+                    },
+                    "snippet": "  342 |   expect((await resultData(page)).count).toBe(200);\n  343 |   expect((await upload(page,Array(5).fill('p10.png'),true)).response.status()).toBe(201);\n> 344 |   await page.goto('/telemetry'); await expect(page.getByTestId('telemetry-pending')).toHaveText('200');\n      |                                                                                      ^\n  345 | });\n  346 | test('TC-G6-2 Retry-After 207/208/209 = 60/60/120', async ({ page }) => {\n  347 |   await reset(page); await login(page); await pause(page,true);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                        "column": 86,
+                        "line": 344
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('telemetry-pending')\nExpected: \u001b[32m\"200\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('telemetry-pending')\u001b[22m\n\n\n  342 |   expect((await resultData(page)).count).toBe(200);\n  343 |   expect((await upload(page,Array(5).fill('p10.png'),true)).response.status()).toBe(201);\n> 344 |   await page.goto('/telemetry'); await expect(page.getByTestId('telemetry-pending')).toHaveText('200');\n      |                                                                                      ^\n  345 | });\n  346 | test('TC-G6-2 Retry-After 207/208/209 = 60/60/120', async ({ page }) => {\n  347 |   await reset(page); await login(page); await pause(page,true);\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:344:86"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:40.550Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G6-1-เพดานคิวและ-Retry-After-199-200-201/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G6-1-เพดานคิวและ-Retry-After-199-200-201/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                    "column": 86,
+                    "line": 344
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-0804e4debf181d2fd90f",
+          "file": "test/e2e/tc.spec.js",
+          "line": 334,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-2 Retry-After 207/208/209 = 60/60/120",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6656,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:48:56.247Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G6-2-Retry-After-207-208-209-60-60-120/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-1439ed7dbaae8dd40d64",
+          "file": "test/e2e/tc.spec.js",
+          "line": 346,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-1 เหตุผล override 9/10/11 code point หลัง trim",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "interrupted",
+                  "duration": 124670,
+                  "error": {
+                    "message": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByTestId('override-open').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-testid=\"override-open\" class=\"btn btn-sm btn-ghost\">แก้ผล</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    217 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m        - element is visible, enabled and stable\u001b[22m\n\u001b[2m        - scrolling into view if needed\u001b[22m\n\u001b[2m        - done scrolling\u001b[22m\n\u001b[2m        - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m      - retrying click action\u001b[22m\n\u001b[2m        - waiting 500ms\u001b[22m\n",
+                    "stack": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByTestId('override-open').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-testid=\"override-open\" class=\"btn btn-sm btn-ghost\">แก้ผล</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    217 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m        - element is visible, enabled and stable\u001b[22m\n\u001b[2m        - scrolling into view if needed\u001b[22m\n\u001b[2m        - done scrolling\u001b[22m\n\u001b[2m        - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m      - retrying click action\u001b[22m\n\u001b[2m        - waiting 500ms\u001b[22m\n\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:364:53",
+                    "location": {
+                      "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                      "column": 53,
+                      "line": 364
+                    },
+                    "snippet": "  362 |   await expect(page.getByTestId('override-error')).toBeVisible(); await expect(row).toHaveAttribute('data-status','WARN');\n  363 |   for (const [reason,status] of [[' 1234567890 ','OK'],[' 12345678901 ','WARN'],['ตรวจภาพซ้ำแล้ว','OK']]) {\n> 364 |     await page.getByTestId('override-open').first().click(); await page.getByTestId('override-status').selectOption(status);\n      |                                                     ^\n  365 |     await page.getByTestId('override-reason').fill(reason); await page.getByTestId('override-submit').click();\n  366 |     await expect(row).toHaveAttribute('data-status',status); await expect(row).toHaveAttribute('data-original-status','WARN');\n  367 |   }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                        "column": 53,
+                        "line": 364
+                      },
+                      "message": "Error: locator.click: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for getByTestId('override-open').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-testid=\"override-open\" class=\"btn btn-sm btn-ghost\">แก้ผล</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    217 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m        - element is visible, enabled and stable\u001b[22m\n\u001b[2m        - scrolling into view if needed\u001b[22m\n\u001b[2m        - done scrolling\u001b[22m\n\u001b[2m        - <div class=\"modal-backdrop\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m      - retrying click action\u001b[22m\n\u001b[2m        - waiting 500ms\u001b[22m\n\n\n  362 |   await expect(page.getByTestId('override-error')).toBeVisible(); await expect(row).toHaveAttribute('data-status','WARN');\n  363 |   for (const [reason,status] of [[' 1234567890 ','OK'],[' 12345678901 ','WARN'],['ตรวจภาพซ้ำแล้ว','OK']]) {\n> 364 |     await page.getByTestId('override-open').first().click(); await page.getByTestId('override-status').selectOption(status);\n      |                                                     ^\n  365 |     await page.getByTestId('override-reason').fill(reason); await page.getByTestId('override-submit').click();\n  366 |     await expect(row).toHaveAttribute('data-status',status); await expect(row).toHaveAttribute('data-original-status','WARN');\n  367 |   }\n    at /workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js:364:53"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "buffer": ""
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-21T23:49:03.070Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/hw9b-stormeye/app/test-results/test-e2e-tc-TC-G8-1-เหตุผล-c114d--10-11-code-point-หลัง-trim/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspace/plans/hw9b-stormeye/app/test/e2e/tc.spec.js",
+                    "column": 53,
+                    "line": 364
+                  }
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-a76821ca30aa91ad822b",
+          "file": "test/e2e/tc.spec.js",
+          "line": 356,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-2 staff/admin แก้ผลไม่ได้",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-9213108014ccc8fd3cf2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 371,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-1 ตัวหารอัตรา OK และ total",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-64b480d51d96727f2a32",
+          "file": "test/e2e/tc.spec.js",
+          "line": 388,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-2 rounding half-up ที่ 49.94/49.95/49.96",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-22a26b35e8ef8fdfcba3",
+          "file": "test/e2e/tc.spec.js",
+          "line": 397,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-3 Bangkok day boundary และ report-date",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-e8fb71d72f8e1ff9e43a",
+          "file": "test/e2e/tc.spec.js",
+          "line": 404,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-1 167/335 = 49.9 เป็น red และไม่แบ่งหน้า",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-2ede3820b632089c6e4e",
+          "file": "test/e2e/tc.spec.js",
+          "line": 418,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-2 1/2 = 50.0 ไม่เป็น red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-1c01902063db25bcf2d2",
+          "file": "test/e2e/tc.spec.js",
+          "line": 424,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-3 168/335 = 50.1 ไม่เป็น red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-73014e3658322b815a14",
+          "file": "test/e2e/tc.spec.js",
+          "line": 429,
+          "column": 1
+        },
+        {
+          "title": "TC-G10-4 override เปลี่ยนอัตราเป็น 0.0 red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-87fc07362bb0adcbeeed",
+          "file": "test/e2e/tc.spec.js",
+          "line": 434,
+          "column": 1
+        },
+        {
+          "title": "TC-G11-1 CSV header และค่าทุกช่องตรงกับ U1/U2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c8e945f0deea1ed6d5a5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 441,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-1 login ครบ 4 บัญชีและรหัสผิด",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-46c694e0e67ea15d0ca5",
+          "file": "test/e2e/tc.spec.js",
+          "line": 451,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-2 staff2 ไม่เห็น U1 และ reviewer เห็นทุกหน่วย",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-405e5ad25572ddf863c8",
+          "file": "test/e2e/tc.spec.js",
+          "line": 459,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-3 admin ดู /telemetry อย่างเดียว",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-70113a028484eb3084eb",
+          "file": "test/e2e/tc.spec.js",
+          "line": 472,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-4 staff1/reviewer1 ถูกกันหน้านอกสิทธิ์",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-8abb1ac0ef8bdce19282",
+          "file": "test/e2e/tc.spec.js",
+          "line": 477,
+          "column": 1
+        },
+        {
+          "title": "TC-FR4-1 S/W/P จากพิกเซล RGB จริง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-19e2388b724595d9c37d",
+          "file": "test/e2e/tc.spec.js",
+          "line": 481,
+          "column": 1
+        },
+        {
+          "title": "TC-FR6-1 คำขอโมเดลและ X-Request-Id/X-Upstream",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-3b7f1db60e20f61b2077",
+          "file": "test/e2e/tc.spec.js",
+          "line": 487,
+          "column": 1
+        },
+        {
+          "title": "TC-FR10-1 attribute ครบและรายการใหม่อยู่บน",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-cf086439576e07cc20fa",
+          "file": "test/e2e/tc.spec.js",
+          "line": 502,
+          "column": 1
+        },
+        {
+          "title": "TC-FR15-1 telemetry-pending และ upstream-row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-75119db6c6ca7e940675",
+          "file": "test/e2e/tc.spec.js",
+          "line": 510,
+          "column": 1
+        },
+        {
+          "title": "TC-FR16-1 build-stamp ทุกหน้า",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c982b1ee0a14a2a1d879",
+          "file": "test/e2e/tc.spec.js",
+          "line": 519,
+          "column": 1
+        },
+        {
+          "title": "TC-FR18-1 BUG_MODE=0 conform และ BUG_MODE=1 มี 3 fault",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-054e5be3c874ecdc2319",
+          "file": "test/e2e/tc.spec.js",
+          "line": 532,
+          "column": 1
+        },
+        {
+          "title": "TC-LB-1 30 รายการเสร็จใน 60 วินาทีผ่าน 2 upstream",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-c294691a86cbf6d6d117",
+          "file": "test/e2e/tc.spec.js",
+          "line": 535,
+          "column": 1
+        },
+        {
+          "title": "TC-FO-1 failover mock ส่ง 20 รายการและตรวจ upstream down",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-1a079b150ebc66567254",
+          "file": "test/e2e/tc.spec.js",
+          "line": 547,
+          "column": 1
+        },
+        {
+          "title": "TC-FR19-1 artifacts pipeline AI และ quality/SLO",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "28a3116979f18f2bdb8b-a36dc0b4f8f738477951",
+          "file": "test/e2e/tc.spec.js",
+          "line": 562,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T23:45:36.889Z",
+    "duration": 330995.76,
+    "expected": 42,
+    "skipped": 23,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

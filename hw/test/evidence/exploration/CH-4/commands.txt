@@ -1,0 +1,36 @@
+# Charter 4 · Playwright CLI transcript (ค่าลับที่ใช้ล็อกอินถูกปกปิด)
+playwright-cli -s=exp goto http://127.0.0.1:3431/login
+playwright-cli -s=exp fill f9e17 reviewer1
+playwright-cli -s=exp fill f9e19 [REDACTED]
+playwright-cli -s=exp click f9e21
+playwright-cli -s=exp snapshot
+# reviewer เห็นผลทุกหน่วยงาน, filter U1/U2, ปุ่มแก้ผล และเมนูรายงานรายวัน
+playwright-cli -s=exp click f10e8
+playwright-cli -s=exp snapshot
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-4/01-daily-report.png
+# พบคอลัมน์ total/OK/WARN/ALERT/INVALID/ERROR/รอผล/อัตราปกติ, ลิงก์ส่งออก CSV และ U2=NA (หลัง reset)
+playwright-cli -s=exp goto http://127.0.0.1:3431/results
+playwright-cli -s=exp click f12e82
+playwright-cli -s=exp snapshot
+playwright-cli -s=exp select f12e135 WARN
+playwright-cli -s=exp fill f12e137 abcdefghi
+playwright-cli -s=exp click f12e139
+playwright-cli -s=exp snapshot
+# เหตุผล 9 ตัวอักษรถูกปฏิเสธด้วย alert ว่าต้องยาวอย่างน้อย 10 ตัวอักษร
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-4/02-override-validation.png
+playwright-cli -s=exp fill f12e137 'ตรวจภาพซ้ำครบ'
+playwright-cli -s=exp click f12e139
+playwright-cli -s=exp snapshot
+# สถานะใหม่ WARN (แก้ผล) และสถานะเดิม INVALID แสดงคู่กัน
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-4/03-override-success.png
+
+# ตรวจสิทธิ์ staff1 เพิ่มเติม
+playwright-cli -s=exp goto http://127.0.0.1:3431/api/auth/logout
+playwright-cli -s=exp goto http://127.0.0.1:3431/login
+playwright-cli -s=exp fill f15e17 staff1
+playwright-cli -s=exp fill f15e19 [REDACTED]
+playwright-cli -s=exp click f15e21
+playwright-cli -s=exp goto http://127.0.0.1:3431/report
+playwright-cli -s=exp snapshot
+# ถูกกันด้วย 403 และพาไป /login?denied=%2Freport
+playwright-cli -s=exp close

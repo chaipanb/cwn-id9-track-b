@@ -1,0 +1,11 @@
+# Charter 2 · Playwright CLI transcript
+playwright-cli -s=exp goto http://127.0.0.1:3431/submit
+playwright-cli -s=exp snapshot
+playwright-cli -s=exp click f2e18
+playwright-cli -s=exp upload /tmp/p90_w61.png
+playwright-cli -s=exp click f2e23
+playwright-cli -s=exp snapshot
+# ตอนรับเข้าคิว QUEUED; หลังประมวลผลเป็น INVALID, p_pct=90, summary_th=สรุปจำลอง p90
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-2/01-cloud-precedence.png
+playwright-cli -s=exp snapshot
+# batch summary: INVALID=1; Top 3 ยังแสดงภาพนี้ด้วย p_pct 90

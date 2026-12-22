@@ -1,0 +1,29 @@
+{
+ "goal": "เติมส่วน GPU ที่ขาดของ StormEye",
+ "defaults": {
+  "difficulty": 3,
+  "timeout": 1800
+ },
+ "nodes": [
+  {
+   "id": "G1",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9b-stormeye/app",
+   "timeout": 1800,
+   "account": "cyolo",
+   "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9b/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9b/spec/06_stormeye.md, and our design /workspace/hw9b/docs/DESIGN.md. Existing code in /workspace/plans/hw9b-stormeye/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9b-yxyyt5, nonce yxyyt5ohpmon, SEED 710101772, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/train/prepare_data.py (download the HF dataset named in the problem file with HF_TOKEN env, build train/val splits with SEED, never touch hidden_eval) and make sure ai/train/train.py consumes it (read train.py and align paths). Write ai/eval/eval_hidden.py: baseline (base model, no adapter) then trained (LoRA adapter served by vLLM) over hidden_eval/ through NGINX port 8080 in ORDER, prompt/temperature 0/max_tokens 128 identical for both, p_pct from logprobs as the problem defines, writing results/quality/baseline_predictions.jsonl and predictions.jsonl per README schema (request_id/x_upstream from NGINX headers), plus results/train/val_predictions.jsonl (M3). Check ai/serving/cluster.sh to learn how vLLM is started (baseline vs adapter via --enable-lora / lora module name) and align."
+  },
+  {
+   "id": "G2",
+   "depends_on": [
+    "G1"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9b-stormeye/app",
+   "timeout": 1800,
+   "account": "cyolo",
+   "prompt": "You are filling GAPS in an exam project before a single, budget-capped GPU rental (2 GPUs, one continuous session, ~$0.33/h, must finish fast). Read the exam spec in /workspace/hw9b/spec/README.md (sections: ระยะ M, ระยะ C, ระบบหลักฐาน steps 1-7 incl. phases table around 'ขั้นที่ 3'/'phase', รูปแบบของไฟล์ผล / schema of predictions.jsonl and loadgen_raw.jsonl, การวัด Serving, Live Training Dashboard 'ขั้นที่ 4') and the problem file /workspace/hw9b/spec/06_stormeye.md, and our design /workspace/hw9b/docs/DESIGN.md. Existing code in /workspace/plans/hw9b-stormeye/app/ai (read it first and keep its contracts: file paths, ports, env names, results dirs). Machine tag hw-9b-yxyyt5, nonce yxyyt5ohpmon, SEED 710101772, ORDER = sorted(ids, key=sha256(f'{nonce}:{id}')). Never put real secrets in files; tokens come from env vars. Do not modify recorder.py (it is supplied separately, sha 954d3c36115e00a9f0d90f5f1024283e3d6addc6126e3ac0ead50517545d4f3a). Keep code runnable on Ubuntu + CUDA image (pytorch/pytorch or vllm/vllm-openai). Syntax-check what you write (python -m py_compile, bash -n). Reply with a short list of files written and how to run them.\n\nTASK: Write ai/run_gpu.sh: the single orchestrator for the rented machine, phase by phase exactly per README phases table (setup -> train -> eval -> serving/bench c1,c2,c3 + failover -> teardown) with the phase signalling README ระบบหลักฐาน requires for recorder.py, deps install (vllm, peft, transformers), prepare_data, train (TRAIN_MAX_MIN 15), eval, serving via ai/serving/cluster.sh, ai/bench/loadgen.py streaming bench, failover test, adapter.tar.gz packaging, and timelapse MP4 via ffmpeg. Idempotent per phase, stop on error. Also write /workspace/plans/hw9b-stormeye/app/dashboard/ (1280x720 4-panel Live Training Dashboard: Vast panel, nvidia-smi, train loss from train-log.csv, eval progress) served locally and fed via SSH tunnel, plus dashboard/capture.py (Playwright python) capturing every 20 s to JPEG <=150KB and scp'ing each frame to ~/evidence/evidence/live/timelapse/frames/ on the rented machine. Host is Windows (Git Bash + python)."
+  }
+ ]
+}

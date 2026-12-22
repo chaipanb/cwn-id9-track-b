@@ -1,0 +1,17 @@
+# Charter 3 · Playwright CLI transcript (test key ถูกปกปิด)
+playwright-cli -s=exp goto http://127.0.0.1:3431/results
+playwright-cli -s=exp snapshot
+# ตารางแสดง seq, attempts, upstream, request id และผลรวมตามสถานะ
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-3/01-results-telemetry.png
+playwright-cli -s=exp goto http://127.0.0.1:3431/api/auth/logout
+# สังเกต redirect ไป http://0.0.0.0:3430/login (SiteGate); เปิด 3431/login โดยตรงเพื่อทำต่อ
+playwright-cli -s=exp goto http://127.0.0.1:3431/login
+playwright-cli -s=exp fill f5e17 admin1
+playwright-cli -s=exp fill f5e19 [REDACTED]
+playwright-cli -s=exp click f5e21
+playwright-cli -s=exp goto http://127.0.0.1:3431/telemetry
+playwright-cli -s=exp snapshot
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-3/02-admin-telemetry.png
+# telemetry แสดง pending=0, dispatcher ทำงาน, seq ล่าสุด=3, streak=0 และ upstream 3 แถว
+playwright-cli -s=exp run-code "async page => await page.evaluate(async () => { const r = await fetch('/api/test/reset',{method:'POST',headers:{'X-Test-Key':'[REDACTED]'}}); return {status:r.status,body:await r.text()}; })"
+# reset ตอบ 200; การสำรวจนี้ไม่ได้กด pause หรือพิสูจน์ fairness/retry

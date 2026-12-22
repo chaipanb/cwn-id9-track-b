@@ -1,0 +1,109 @@
+{
+ "run_id": "qa-docs-1",
+ "mode": "run",
+ "goal": "เขียนเอกสาร QA ระยะ D (Test Charter + Test Plan) ทั้ง 2 แทร็ก",
+ "created": "2026-12-21T16:00:29+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "QA": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "QA",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9a-sitegate/app",
+    "timeout": 2400,
+    "account": "cyolo",
+    "prompt": "Write Thai QA docs for SiteGate (Track A, problem 7). Sources: /workspace/hw9a/spec/README.md (phase D rows D1-D5 ~lines 440-460, rubric ~985-1000, web requirements section), /workspace/hw9a/spec/07_sitegate.md (minimum required test cases - include ALL), /workspace/hw9a/docs/USER-STORIES.md, REQUIREMENTS.md, DESIGN.md, TEST-DATA.md, and existing Playwright suite test/e2e/tc.spec.js (41 tests). DO NOT read /workspace/hw9a/docs/BUGS-SECRET.md. Write: test/CHARTERS.md (>=4 exploratory charters Explore/With/To discover, timebox, risks; for each: 'ผลที่คาด' filled, 'ผลที่พบ' = 'รอสำรวจ') and test/TEST-PLAN.md (header 'ผู้เขียน: Codex (OpenAI) — บัญชี cyolo1'; >=30 TC with ids matching the TC-xx ids already used in tc.spec.js where possible; every problem-file minimum TC marked; traceability matrix every FR and BR -> TC; boundary values; each TC: id, title, FR/BR/US, preconditions, data, steps, expected (data-testid/status), automation (spec test name); numeric Exit Criteria: 100% Must TC pass, 0 open Critical/High, >=95% overall; scope, env (mock mode port 3430), risks). Copy thresholds exactly from spec. Report TC count and any FR/BR without TC.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T16:00:51+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "จัดทำเอกสารแล้ว:\n\n- [CHARTERS.md](/workspace/plans/hw9a-sitegate/app/test/CHARTERS.md) — 4 charters ครบช่อง Explore / With / To discover, timebox, risks, ผลที่คาด และ “รอสำรวจ”\n- [TEST-PLAN.md](/workspace/plans/hw9a-sitegate/app/test/TEST-PLAN.md) — 51 TC, รวมขั้นต่ำจากโจทย์ครบ 18/18 พร้อม traceability และ numeric exit criteria\n\n**FR/BR ที่ไม่มี Test Case: ไม่มี** — ครอบคลุม FR-01–FR-17 และ BR-G1–G12, BR-R1–R4\n\nชุด Playwright ปัจจุบันมี 41 tests และมีช่องว่างที่ระบุไว้ในแผน: ยังไม่พิสูจน์ G4 fairness 4:1 โดยตรง หรือสูตร Retry-After ที่ 208/209/217; FR-16/FR-17 ต้องตรวจ artifacts และ benchmark แยกจากเว็บจำลอง ไม่ได้รัน test ตามคำสั่งที่มีในงาน",
+   "error": "",
+   "out": "/workspace/.agent-team/qa-docs-1/out/QA.md",
+   "ended": "2026-12-21T16:04:48+07:00",
+   "duration_s": 236.8,
+   "review": null
+  },
+  "QB": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "QB",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/hw9b-stormeye/app",
+    "timeout": 2400,
+    "account": "cyolo",
+    "prompt": "Write Thai QA docs for StormEye (Track B, problem 6). Sources: /workspace/hw9b/spec/README.md (phase D rows D1-D5 ~lines 440-460, rubric ~985-1000, web requirements section), /workspace/hw9b/spec/06_stormeye.md (minimum required test cases - include ALL), /workspace/hw9b/docs/USER-STORIES.md, REQUIREMENTS.md, DESIGN.md, TEST-DATA.md, and the existing Playwright suite under test/e2e/. DO NOT read /workspace/hw9b/docs/BUGS-SECRET.md. Write: test/CHARTERS.md (>=4 exploratory charters Explore/With/To discover, timebox, risks; for each 'ผลที่คาด' filled, 'ผลที่พบ' = 'รอสำรวจ') and test/TEST-PLAN.md (header 'ผู้เขียน: Codex (OpenAI) — บัญชี cyolo1'; >=30 TC with ids matching TC ids already used in the e2e suite where possible; every problem-file minimum TC marked; traceability matrix every FR and BR -> TC; boundary values e.g. R1 p_pct 39/40/69/70, R4 S 99/100; each TC: id, title, FR/BR/US, preconditions, data, steps, expected (data-testid/status), automation (spec test name); numeric Exit Criteria: 100% Must pass, 0 open Critical/High, >=95% overall; scope, env (mock mode port 3430), risks). Copy thresholds exactly from spec. Report TC count and any FR/BR without TC.",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "cyolo1",
+   "started": "2026-12-21T16:00:51+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6-luna",
+   "effort": "high",
+   "value": "จัดทำเอกสาร QA แล้ว:\n\n- [test/CHARTERS.md](/workspace/plans/hw9b-stormeye/app/test/CHARTERS.md) มี 4 charters ครบ Explore / With / To discover, timebox, risks และผลที่คาด; ทุกข้อกำหนดผลที่พบเป็น “รอสำรวจ”\n- [test/TEST-PLAN.md](/workspace/plans/hw9b-stormeye/app/test/TEST-PLAN.md) มี 43 Test Case รวมขั้นต่ำเฉพาะโจทย์ครบ 19 ข้อ, ค่าขอบและ threshold, scope/env/risks, Exit Criteria และ traceability ครบ FR-01–19 กับ G1–G12/R1–R4 ไม่มี FR หรือ BR ที่ขาด TC\n- แยกกรณีที่ suite ปัจจุบันยังไม่มี assertion เป็นตรวจมือ/เพิ่มไว้ชัดเจน\n\nไม่ได้รันชุดทดสอบ เพราะงานนี้เป็นการเขียนเอกสาร",
+   "error": "",
+   "out": "/workspace/.agent-team/qa-docs-1/out/QB.md",
+   "ended": "2026-12-21T16:07:50+07:00",
+   "duration_s": 418.8,
+   "review": null
+  }
+ },
+ "accounts": {
+  "cyolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 21.5s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": "2026-12-21T09:02:31+07:00",
+    "primary": {
+     "used_percent": 0.0,
+     "window_minutes": 43200,
+     "resets": "2027-01-20 09:02"
+    },
+    "week_pct": 0,
+    "plan": "free"
+   }
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "cyolo1"
+ ]
+}

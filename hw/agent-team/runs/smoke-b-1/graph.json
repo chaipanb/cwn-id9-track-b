@@ -1,0 +1,18 @@
+{
+ "goal": "CPU smoke test ของ pipeline GPU StormEye ก่อนเช่าเครื่องจริง",
+ "defaults": {
+  "difficulty": 3,
+  "timeout": 3000
+ },
+ "nodes": [
+  {
+   "id": "S1",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/hw9b-stormeye/app",
+   "timeout": 3000,
+   "account": "cyolo",
+   "prompt": "Goal: make ai/run_gpu.sh of this StormEye project (Qwen3-VL-2B-Instruct + LoRA, vLLM 1 replica per GPU on 8001/8002 behind NGINX 8080) work FIRST TIME on a paid rented 2x24GB GPU machine (image pytorch/pytorch cuda12.x runtime), by a CPU smoke rehearsal here (no GPU). Read ai/run_gpu.sh, ai/train/*.py, ai/eval/*.py, ai/serving/cluster.sh, ai/bench/*.py, and README /workspace/hw9b/spec/README.md (ระบบหลักฐาน ขั้นที่ 3 phases+files, 'ข้อควรระวังบนเครื่องที่เช่า' incl. transformers v5 warmup_steps & no HF_HUB_OFFLINE in train & stale VLLM::EngineCore, schema predictions.jsonl / loadgen_raw.jsonl, การวัด Serving streaming TTFT) and problem /workspace/hw9b/spec/06_stormeye.md (p_pct from logprobs, max_tokens 128, temperature 0). Smoke plan: scratch HW_DIR=/tmp/smoke_hw; SMOKE=1 env you add: tiny dataset subset (HF dataset may be downloadable without token if not gated; otherwise synthesize a few images+labels), training 2-3 optimizer steps on CPU with the real train.py code path (tiny max_steps; if a 2B model on CPU is too slow/RAM-heavy, use a tiny Qwen2-VL-compatible test model id via env BASE_MODEL only in SMOKE), and replace vLLM with a small local OpenAI-compatible stub server (stream + logprobs) ONLY in SMOKE so NGINX, eval_hidden, loadgen streaming and failover code paths are exercised for real. Fix every bug found in real code paths without weakening real-run defaults (TRAIN_MAX_MIN 15, both GPUs, README durations). Ensure: phase file written before each phase; results written live under ~/hw/results; NGINX logs in results/serving with log_format hw ending tag hw-9b-yxyyt5; request_id/x_upstream saved from NGINX headers; predictions one line per manifest id; adapter saved under results/train/weights before teardown and packaged adapter.tar.gz; vllm served adapter via --enable-lora with correct lora module name; GPU checks skipped only when SMOKE=1. Add run_gpu.sh --check (2 GPUs via nvidia-smi, recorder running, hidden_eval+manifest.csv present, HF_TOKEN set, disk>=60GB). Do not touch web/ or test/. Report: what ran, bugs fixed, remaining risks, exact real-run command sequence."
+  }
+ ]
+}

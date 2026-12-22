@@ -1,0 +1,26 @@
+{
+  "tag": "hw-9b-yxyyt5",
+  "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "train_seconds": 839.6,
+  "train_loop_seconds": 790.9,
+  "best_epoch": 2.736,
+  "best_step": 1368,
+  "method": "lora",
+  "seed": 710101772,
+  "lora_rank": 16,
+  "image_size": 256,
+  "val": {
+    "val_loss": 0.03956,
+    "f1_damaged": 0.984,
+    "precision_damaged": 1.0,
+    "recall_damaged": 0.968,
+    "how": "label-token decision, teacher forced prefix; vLLM numbers in eval_val.py output"
+  },
+  "files": [
+    {
+      "name": "adapter.tar.gz",
+      "sha256": "623b973edfe0e67175826be04bc22320c0d9d3f373ddc417e4719a27b5f3b848",
+      "bytes": 64568788
+    }
+  ]
+}

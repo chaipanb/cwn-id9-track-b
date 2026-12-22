@@ -1,0 +1,19 @@
+# Charter 1 · Playwright CLI transcript (ค่าลับที่ใช้ล็อกอินถูกปกปิด)
+playwright-cli --config=/tmp/stormeye-playwright-cli.json -s=exp open http://127.0.0.1:3431/login
+playwright-cli -s=exp snapshot
+playwright-cli -s=exp fill e17 staff1
+playwright-cli -s=exp fill e19 [REDACTED]
+playwright-cli -s=exp click e21
+playwright-cli -s=exp snapshot
+# หน้า /submit แสดงขีดจำกัด 1–30 ไฟล์, 5,242,880 bytes และ urgent ≤5
+playwright-cli -s=exp click f1e23  # ไม่เลือกไฟล์
+playwright-cli -s=exp snapshot
+# alert: ต้องเลือกอย่างน้อย 1 ภาพ · ไม่มีรายการใดในชุดนี้ถูกบันทึก
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-1/01-submit-empty.png
+playwright-cli -s=exp click f1e18
+playwright-cli -s=exp upload /tmp/stormeye-explore-p10.png
+playwright-cli -s=exp check f1e21
+playwright-cli -s=exp click f1e23
+playwright-cli -s=exp snapshot
+# ได้หน้า batch ด่วน 1 รายการ; เริ่ม QUEUED แล้วภายหลังจบ OK, seq=2, attempts=1
+playwright-cli -s=exp screenshot --filename=test/evidence/exploration/CH-1/02-urgent-single.png
